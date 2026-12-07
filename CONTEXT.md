@@ -141,8 +141,215 @@ extraites de sim.cesim.com (cas `gc_case_10`). Ce sont les deux langues du **mê
   sur les décisions.
 - Europe : pas d'usine dans les deux versions (marché d'export uniquement).
 
+## La plateforme Cesim Global Challenge — fonctionnement et implications
+
+Sources de cette section (consultées le 07/12/2026) : guide officiel FR *Introduction à Cesim Global
+Challenge* (cesim.com/hubfs/Guide books/FR/), présentation officielle GC v2.11, document *GC Valuation
+Principles*, fiche pratique Suffolk University. Le cas joué est `gc_case_10` (Mobilé Inc.). Les paramètres
+réels (nombre de tours, modules activés, critère de notation) sont fixés par l'instructeur : **à vérifier
+dans `Manuels` et `Planning` avant le premier tour officiel**.
+
+### Ce qu'est la plateforme, et ce que ça change pour nous
+
+- Éditeur finlandais (Cesim Oy, Helsinki), 100 % web, aucun logiciel à installer, accessible depuis
+  n'importe quel navigateur.
+- Un « univers » regroupe **2 à 12 équipes de 1 à 8 membres**. Toutes démarrent dans une situation
+  strictement identique (mêmes parts, mêmes profits) et affrontent **les mêmes conditions de marché**.
+- **On joue contre les autres équipes, pas contre un ordinateur** : nos résultats dépendent de nos
+  décisions *relatives* à celles des concurrents (« performance relative »). Une bonne décision isolée
+  peut être mauvaise si tout le monde fait mieux.
+- Chaque membre a son propre compte et peut préparer **plusieurs scénarios** ; la page
+  `Liste des décisions` compare les colonnes, et seule la colonne **Équipe** est utilisée pour le calcul.
+  D'où la règle : un membre désigné finalise et enregistre « Enregistrer en tant que décisions de l'équipe ».
+- Forums d'équipe / d'univers / de session pour coordonner.
+
+### Le rythme d'un tour
+
+| Étape | Contenu |
+|---|---|
+| 0. Présentation + **tour(s) d'entraînement** | Résultats sans aucune influence : après l'entraînement, tout est remis à la situation initiale |
+| 1. Stratégie et objectifs | Technologies à développer, marchés prioritaires, positionnement, capacité, financement |
+| 2. Tours officiels (**5 à 12**, souvent 8) | Un tour = un exercice fiscal |
+| 3. Analyse du parcours | Restitution finale |
+
+Cycle interne de chaque tour : (1) lire les nouvelles `Conditions de marché` et analyser les résultats du
+tour précédent → (2) planifier et saisir les décisions → (3) vérifier le `Prévisionnel financier` et
+enregistrer → (4) à l'échéance, le système calcule les résultats de **toutes** les équipes.
+
+- Cases **blanches** = décisions réellement utilisées ; cases **bleues** = estimations, utilisées seulement
+  pour construire les budgets.
+- **Aucune modification possible après l'échéance.** Sans enregistrement, le système reprend les décisions
+  du tour précédent (ou les valeurs par défaut) — piège classique.
+
+### Critère de performance : le retour cumulé aux actionnaires (TSR)
+
+Le critère de référence est le **cumulative total shareholder return**, annualisé :
+
+`[(cours final + dividendes cumulés par action) / cours initial]^(1/nb d'années) − 1`
+
+- Il combine **cours de l'action + dividendes** (ex. : 10 → 12 avec 1 de dividende = 30 % sur l'année).
+- L'instructeur peut choisir autre chose (parts de marché, bénéfices cumulés, croissance du CA, réputation
+  ESG) — **à confirmer**. Mais le TSR est recommandé car il « punit » les décisions court-termistes :
+  le cours incorpore les cash-flows futurs et le **risque** (risque de crédit, risque pays…), donc un
+  endettement lourd ou un pari technologique risqué font monter le taux de rendement exigé et baisser la valeur.
+- La valorisation s'appuie notamment sur des multiples **EV/EBITDA** et sur la capacité à dégager du cash
+  durable. **Conséquence stratégique : couper la R&D ou la pub pour embellir le résultat net fait
+  mécaniquement monter le RN et baisser le TSR.** Le score récompense la croissance rentable et durable,
+  pas le profit comptable d'un tour.
+
+### Où se trouve quoi
+
+| Onglet / page | Usage |
+|---|---|
+| Accueil | Vue d'ensemble, échéances, messages, tâches |
+| Décisions | `Tutoriel`, `Conditions de marché`, `Demande`, `Production` (+ `Stocks`, `Achats`), `RH`, `R&D`, `Marketing`, `Logistique`, `Impôts`, `Finance`, `Liste des décisions`, `Prévisionnel financier` |
+| Résultats | Synthèse, rapports financiers, ratios, résultats par zone, production, coûts, RH, ESG, `Classement`, `Création de valeur` — export Excel possible |
+| Planning | Dates limites des tours |
+| Manuels | Manuel utilisateur, description du cas, documents de l'instructeur |
+| Équipes / Forums | Composition, échanges |
+
+### Les 8 mécaniques qui font le résultat
+
+**1. La demande est saisie par nous, pas calculée par le marché.**
+Sur la page `Demande`, on déclare la part de marché visée par produit et par zone ; c'est cette valeur qui
+pilote ventes et production. Méthode officielle en 3 étapes : estimer la croissance totale du marché →
+répartir entre technologies → estimer notre part **dans chaque technologie**, puis la convertir en part du
+marché total. Exemple du guide : Techno 1 = 60 % du marché, on vise 20 % de cette techno → saisir
+60 % × 20 % = **12 %**. Erreur classique : saisir 20 %.
+
+**2. La couverture réseau n'est pas une prévision de demande.**
+Elle indique la part de la population réellement équipée par technologie, marché par marché. Hors
+couverture, personne n'achète, même avec la meilleure offre. Les réseaux se déploient d'abord dans les
+zones denses ; une techno nouvelle est jugée plus attractive à caractéristiques égales. Développer toutes
+les technologies est trop coûteux : il faut **choisir une trajectoire**.
+
+**3. La capacité est rigide et la production est pilotée par la demande.**
+- 2 zones de production (USA, Asie) × 2 lignes maximum = **4 lignes**, et **4 technologies différentes
+  productibles au plus** simultanément.
+- Les usines sont au départ uniquement aux USA. Un investissement met **deux tours** à être opérationnel →
+  toute décision de capacité doit être prise avec 2 tours d'avance.
+- Pas de stocks dans le cas Mobile par défaut : si la demande est surestimée, la production est réduite
+  automatiquement avec une **pénalité de 5 à 10 %** sur les coûts ; si elle est sous-estimée, la production
+  **n'augmente pas** et les ventes sont perdues.
+- Coût unitaire fonction du taux d'utilisation : minimum vers **75–85 %** (multiplicateur ≈ 1,00) ; 1,045 à
+  100 % ; 1,15 à 20 % comme à 120 %. **Minimiser le coût unitaire ne maximise pas forcément le profit** :
+  il faut arbitrer avec le volume vendu et la marge.
+
+**4. Courbe d'apprentissage : produire beaucoup et longtemps, dans la bonne zone.**
+Le coût unitaire baisse avec la production **cumulée mondiale par technologie**, et la pente est plus
+favorable en Asie (exemple du guide, à 10 000 unités : ≈ 49,5 USD aux USA contre ≈ 38 USD en Asie).
+La sous-traitance **fait perdre cet effet** et exige d'immobiliser une ligne interne dédiée au produit
+sous-traité ; ses volumes sont plafonnés par tour, avec des plafonds plus élevés pour les équipes qui y
+recourent régulièrement.
+
+**5. R&D : vitesse contre coût.**
+- Interne : disponible **au tour suivant**, projet cumulable sur plusieurs tours, et **moins cher en
+  investissement progressif** qu'en une seule fois.
+- Licence : **disponibilité immédiate**, paiement unique, droits sans limite de durée ; le prix baisse à
+  mesure que la technologie vieillit.
+- Les deux se combinent (licence pour combler un retard, interne pour la suite). Si licence et interne
+  visent le même tour, **la licence est traitée en premier**.
+- Les dépenses R&D sont des **charges**, pas des immobilisations → forte volatilité du compte de résultat.
+
+**6. Marketing : prix dominant, pub à trois niveaux, ciblage auto-réalisateur.**
+La fonction de demande est continue (pas de seuil brutal). Le prix est le facteur principal et son
+élasticité est toujours négative, avec une intensité différente par marché. La publicité se saisit par
+produit ; la somme par zone = effort du marché, la somme totale = effort du groupe.
+Le `Ciblage de la stratégie marketing` (équilibré / prix bas / fonctionnalités / visibilité / développement
+durable / image) **amplifie l'effet correspondant et pénalise l'incohérence** : annoncer « prix bas » sans
+prix compétitif coûte plus cher que rester « équilibré ».
+
+**7. Logistique : des priorités à renseigner même sans pénurie annoncée.**
+Si l'offre est suffisante, les livraisons sont organisées automatiquement au coût logistique le plus faible
+(transport + douane). En cas de pénurie, l'ordre de livraison suit **nos priorités**, définies par
+technologie et par zone de production. Les zones servies en dernier sont celles qui perdent des ventes.
+Règle de bon sens : prioriser la meilleure marge nette après fret et droits de douane, et produire en Asie
+pour l'Asie.
+
+**8. Finance, impôts et trésorerie : la contrainte qui valide tout le reste.**
+- Trésorerie minimale exigée : **2 M USD** (dans le guide). En cas de manque, le système contracte
+  d'office un **emprunt court terme d'urgence**, plus cher que le long terme, remboursé automatiquement
+  ensuite. Un découvert non anticipé est un signal de mauvaise planification.
+- Dette long terme ajustable ; plus l'endettement monte, plus le taux exigé monte (effet de levier).
+- **Dividendes et rachats d'actions** valorisés au cours de **début de tour** ; un rachat n'est possible
+  qu'à hauteur des bénéfices non distribués. Décisions financières prises au niveau de la maison mère (USA).
+- **Prêts internes** entre filiales pour rapatrier du cash ou financer une usine asiatique.
+- **Prix de transfert** : coefficient **entre 1 et 2** appliqué au coût variable direct, qui fixe la marge
+  de la filiale de production ; il déplace le bénéfice entre zones et exploite les écarts de taux d'impôt.
+  Les pertes reportables sont prises en compte → **il y a toujours un intérêt à l'utiliser**.
+- Les frais R&D sont répartis entre zones **au prorata du nombre d'usines** (ex. 10 USA + 2 Asie → 10/12
+  et 2/12).
+
+### Modules optionnels : à vérifier avant de bâtir la stratégie
+
+Dans le cas Mobilé par défaut, les modules **stocks, RH, ESG/RSE sont désactivés** ; l'instructeur doit
+les activer au démarrage. Or notre description de cas parle de 200 ingénieurs, de R&D interne et de
+fournisseurs RSE → ils sont probablement activés chez nous. **À contrôler dans l'interface** (pages `RH`,
+`Achats`, `ESG` visibles ou non) avant le premier tour officiel, car cela change la nature des décisions :
+
+- **RH activé** : trois décisions par tour (effectif, salaire mensuel, budget formation mensuel) ; la R&D
+  interne se raisonne alors en **jours-homme** et non en budget ; la rotation dépend du salaire, de la
+  formation, de la performance de l'entreprise et du taux d'occupation ; la productivité dépend de
+  l'attractivité salariale, de la **formation cumulée** et d'un **faible turnover**. Il faut synchroniser
+  projet R&D et effectif disponible.
+- **RSE/Achats activé** : **5 fournisseurs de composants**, notés en étoiles (éthique, durabilité) avec des
+  prix différents ; changer de fournisseur coûte un montant fixe ; des **études indépendantes** permettent
+  d'anticiper l'évolution des notes et des prix. L'image ainsi construite soutient la demande.
+- **ESG complet** : part d'énergie renouvelable, recyclabilité, amélioration des process (réduit CO2,
+  énergie, eau mais peut augmenter les coûts ou réduire la capacité), priorités de formation, politiques
+  de travail, service client/garantie/protection des données (sanctions en % du CA si non-conformité),
+  certifications dont le niveau accessible dépend de la performance ESG réelle. Le ciblage marketing
+  « développement durable » remplace alors « visibilité » et amplifie ces effets.
+
+### Lire les résultats comme un diagnostic
+
+Rapports disponibles : Synthèse, rapports financiers (compte de résultat et bilan consolidés, par zone,
+flux de trésorerie de la maison mère), Ratios, Résultats par zone (demande, ventes, parts, performance
+commerciale), Rapport de production, Rapport de coûts (rebuts, coûts de production et logistique, marges
+par produit et marché), Rapport RH, Développement durable, plus `Classement` et `Création de valeur`.
+
+Ratios à suivre : EBITDA/CA, EBIT/CA, marge nette (ROS), autonomie financière (fonds propres/total actif),
+gearing ((dettes LT + CT − trésorerie)/fonds propres), ROCE (EBIT/(actif − passif courant)), ROE
+(résultat/fonds propres moyens), BNPA, rendement du dividende, PER.
+
+Méthode d'analyse en cas d'écart entre prévision et réel : comparer **réel / prévision / concurrents**, puis
+chercher la cause dans l'ordre prix → publicité → technologie et fonctionnalités → couverture réseau →
+capacité de production → image ESG → priorités de livraison.
+
+### Procédure de tour (notre standard, à réutiliser tel quel)
+
+1. Lire `Conditions de marché` + résultats du tour précédent (parts, prix concurrents, écarts expliqués).
+2. Choisir les marchés et les technologies ; vérifier la **couverture réseau** par zone.
+3. `Demande` : croissance totale × répartition techno × part visée = part du marché total à saisir.
+4. `Production` : confronter capacité et demande ; arbitrer interne / sous-traitance ; viser 75–85 %
+   d'utilisation ; lancer tout investissement de capacité **deux tours avant** le besoin.
+5. `R&D` : calendrier techno aligné sur la couverture ; licence uniquement si le besoin est immédiat.
+6. `Marketing` : fonctionnalités réellement disponibles, prix vs concurrence, pub cohérente avec le ciblage.
+7. `Logistique` : renseigner les priorités de livraison, même sans pénurie prévue.
+8. `Impôts` : coefficient de transfert entre 1 et 2, en tenant compte des pertes reportables.
+9. `Finance` : prévisionnel, trésorerie > 2 M USD, éviter le découvert, dividendes seulement si le cash le permet.
+10. **Enregistrer dans la colonne Équipe** avant l'échéance, par le responsable désigné du tour.
+
+### Erreurs classiques à ne pas reproduire
+
+- Confondre prévision de couverture réseau et prévision de demande.
+- Saisir sa part par technologie au lieu de sa part du marché total.
+- Surestimer la demande (pénalité 5–10 %) ou la sous-estimer (ventes perdues, aucun rattrapage).
+- Commander une usine trop tard : deux tours de délai.
+- Pousser la capacité à 100 % en croyant baisser les coûts (optimum 75–85 %).
+- Sous-traiter systématiquement et perdre la courbe d'apprentissage.
+- Acheter une licence pour une technologie qui n'aura pas de couverture réseau.
+- Laisser prix ou publicité aux valeurs par défaut.
+- Oublier d'enregistrer les décisions **d'équipe** (les décisions individuelles ne sont pas calculées).
+- Optimiser le résultat net au lieu du TSR (couper R&D/pub → RN flatteur, cours sanctionné).
+- Laisser les priorités de livraison vides et perdre les ventes des zones servies en dernier.
+- Ne pas toucher aux prix de transfert alors que des pertes sont reportables.
+
 ## État actuel
 
 - Dépôt partagé initialisé (`main`, dernier commit local `366340d init`), contenu dupliqué en EN/FR dans `*.pdf`.
-- Contexte documenté à partir des PDF (07/12/2026). Prochaine étape : lecture des briefings/paramètres de
-  la simulation et plan d'action initial (voir `TASKS.md`).
+- Contexte documenté à partir des PDF (07/12/2026) puis enrichi avec le fonctionnement officiel de la
+  plateforme Cesim Global Challenge (guide FR, présentation GC, principes de valorisation).
+- Prochaine étape : ouvrir la session réelle, relever les paramètres (nombre de tours, modules activés,
+  critère de notation, calendrier) et écrire le plan d'action initial dans `TASKS.md`.
+
