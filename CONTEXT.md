@@ -210,18 +210,29 @@ Le critère de référence est le **cumulative total shareholder return**, annua
 
 ### Les 8 mécaniques qui font le résultat
 
-**1. La demande est saisie par nous, pas calculée par le marché.**
-Sur la page `Demande`, on déclare la part de marché visée par produit et par zone ; c'est cette valeur qui
-pilote ventes et production. Méthode officielle en 3 étapes : estimer la croissance totale du marché →
-répartir entre technologies → estimer notre part **dans chaque technologie**, puis la convertir en part du
-marché total. Exemple du guide : Techno 1 = 60 % du marché, on vise 20 % de cette techno → saisir
-60 % × 20 % = **12 %**. Erreur classique : saisir 20 %.
+**1. La demande est calculée par le modèle de marché ; la page `Demande` ne sert qu'à budgéter.**
+Sur la page `Demande`, la croissance et la part de marché sont des **estimations** (cases bleues) : elles
+construisent le prévisionnel et le plan de production, elles ne fixent pas les ventes. La demande réelle est
+calculée par la plateforme à partir de nos prix, fonctionnalités, publicité et technologies disponibles,
+face aux concurrents. **Vérifié au tour d'entraînement** : nous avions saisi 13,6 % aux USA et obtenu
+10,7 % ; 12,6 % en Asie et obtenu 19 % ; 10,2 % en Europe et obtenu 4 %. Surestimer sa part ne fait donc
+pas vendre plus — ça ne fait que fausser le prévisionnel. Méthode de saisie (pour le budget) : estimer la
+croissance totale du marché → répartir entre technologies → estimer notre part **dans chaque technologie**,
+puis la convertir en part du marché total (Techno 1 = 60 % du marché, on vise 20 % de cette techno →
+saisir 60 % × 20 % = **12 %**).
 
 **2. La couverture réseau n'est pas une prévision de demande.**
 Elle indique la part de la population réellement équipée par technologie, marché par marché. Hors
 couverture, personne n'achète, même avec la meilleure offre. Les réseaux se déploient d'abord dans les
 zones denses ; une techno nouvelle est jugée plus attractive à caractéristiques égales. Développer toutes
 les technologies est trop coûteux : il faut **choisir une trajectoire**.
+
+**2 bis. La pénurie se règle par les priorités de livraison, pas par la demande déclarée.**
+Quand la demande dépasse le stock disponible, la plateforme sert les zones **dans l'ordre de nos priorités
+de livraison**, jusqu'à épuisement. La zone servie en dernier perd ses ventes. Conséquence : la priorité doit
+suivre la **marge nette par unité** (prix local converti − coût de production − transport), pas un ordre
+historique. Au tour d'entraînement, nous avons servi l'Asie (105 USD de marge/unité) avant l'Europe
+(205 USD) : 991 k de demande européenne non servie, ~100 M USD de marge perdus.
 
 **3. La capacité est rigide et la production se décide avant de connaître la demande.**
 - 2 zones de production (USA, Asie), 4 lignes au maximum, **4 technologies différentes productibles au
@@ -546,6 +557,47 @@ Aucune unité exportée : la demande USA déclarée (5 412 k) absorbe toute la p
 - **Écart à vérifier** : EBITDA −76 402 k au compte de résultat contre −47 402 k dans le tableau de
   trésorerie (29 000 k d'écart) — un des deux écrans n'était pas rafraîchi.
 
+## Résultats du tour d'entraînement — les 8 équipes (export `Historique/tour_00_resultats.xls`)
+
+Détail complet : `Historique/tour_00_notes.md`. Résumé :
+
+| Équipe | CA | Résultat net | Volume vendu | Cours | TSR | Licences R&D |
+|---|---|---|---|---|---|---|
+| Marine | 1 545 254 | 311 609 | 6 100 k | **201** | **75 %** | 110 000 |
+| Bleu | 1 466 792 | **409 468** | 5 685 k | 198 | 73 % | 0 |
+| Rose | 1 376 122 | 359 311 | 5 400 k | 196 | 72 % | 0 |
+| Ocre | 1 672 156 | 156 517 | 5 180 k | 196 | 71 % | 440 000 |
+| Gris | 1 235 126 | 391 039 | 4 310 k | 190 | 66 % | 0 |
+| Orange | 1 028 878 | 269 487 | 3 959 k | 171 | 49 % | 0 |
+| Rouge | 1 055 208 | 25 809 | 3 324 k | 139 | 22 % | 265 000 |
+| **Vert (nous)** | 1 051 801 | **−231 031** | 3 960 k | **119** | **4 %** | **540 000** |
+
+### Les lois du jeu révélées par ce tour
+
+1. **Le cours de l'action suit le chiffre d'affaires et la trésorerie, pas la marge.** Le classement de
+   valorisation suit presque exactement `CA + trésorerie` (ratio 2,8 à 3,5 sur les 8 équipes). D'où : le
+   volume passe avant la marge unitaire, et les charges qui brûlent du cash (licences) sont doublement
+   punies — elles baissent le résultat *et* la trésorerie.
+2. **Le prix est très élastique, et le marché est plus bas qu'on ne le croyait.** Aux USA, 250 USD → 3 469 k
+   vendus (Marine, 21 % de part) ; 300 → 1 742 k (nous, 11 %) ; 400 → 870 k (Rouge). Baisser le prix
+   augmente le CA et la marge totale tant que la capacité suit.
+3. **La sous-traitance est le levier de volume le moins cher** : **87 USD/unité aux USA** (contre 78 en
+   interne), 107-109 en Asie, plafond 1 000 k par zone. Les cinq équipes qui ont sous-traité ont vendu
+   4 828 à 6 100 k unités ; celles qui ne l'ont pas fait sont restées à 3 960-4 310 k.
+4. **Les licences R&D ne se remboursent pas en un tour.** Les trois meilleurs résultats (Bleu, Gris, Rose)
+   n'ont acheté **aucune** licence. Nos 540 000 k de licences ont absorbé 87 % de notre marge de
+   contribution (620 M). Seule exception : Ocre, 440 000 k de licences pour vendre 352 k unités de Tech 2 à
+   700 USD (109 M de marge) — rentable, mais pas décisif.
+5. **La course à la capacité est lancée** : personne n'a encore d'usine neuve, mais 6 équipes en ont commandé
+   (Rouge +2 USA +1 Asie, Ocre +2/+1, Rose +2 Asie, Marine +2 Asie, Gris +1/+1, Orange +1 Asie). Nous : **0**.
+6. **L'embauche massive est un pari payant** : Marine est passé à **1 006 ingénieurs** (811 recrutements,
+   salaire 5 500 USD), Bleu à 600, Ocre à 450. Nous sommes restés à 200.
+7. **L'Europe a été affamée par tout le monde** : 5 576 k de demande non servie dans l'industrie. C'est le
+   marché où la marge unitaire est la plus élevée et celui que nous avons le moins servi (427 k).
+8. **Le prix de transfert au coefficient 1,0 est déjà le bon réglage** : l'impôt est calculé **par zone**, sans
+   consolidation. Notre perte est concentrée aux USA (35 %) où elle ne crée aucun bouclier fiscal immédiat,
+   pendant que l'Asie (15 %) et l'Europe (31 %) payaient 47 681 k d'impôt.
+
 ## Situation initiale chiffrée (export Cesim `tour_00_situation-initiale.xls`)
 
 Les 8 équipes démarrent strictement à l'identique. Détail complet dans `Historique/tour_00_notes.md`.
@@ -574,8 +626,11 @@ Les 8 équipes démarrent strictement à l'identique. Détail complet dans `Hist
 - Contexte documenté à partir des PDF (07/12/2026) puis enrichi avec le fonctionnement officiel de la
   plateforme Cesim Global Challenge, les paramètres réels de la session (7 tours, stocks et RH activés,
   conditions de marché) et le relevé de l'interface.
-- Tour d'entraînement analysé : le risque a été pris du mauvais côté (demande au lieu de l'offre), verdict
-  chiffré ci-dessus. Les décisions individuelles existent, la colonne Équipe non.
-- Prochaine étape : localiser la saisie des prix de transfert, arrêter la stratégie du tour 1 (prix tenus,
-  capacité, R&D interne, publicité) et la répartition des rôles dans `TASKS.md`.
+- Tour d'entraînement joué et analysé : **8ᵉ sur 8** (résultat net −231 031 k, cours 119 USD, TSR 4 %).
+  Les 8 stratégies sont décrites dans `Historique/tour_00_notes.md` et résumées ci-dessus.
+- Le classement de valorisation suit le **volume** (CA + trésorerie), pas la marge : la stratégie du tour 1
+  est donc prix bas + capacité maximale (sous-traitance 1 000 k par zone, au moins une usine) + zéro licence
+  + priorité de livraison recalculée sur la marge nette par unité.
+- Prochaine étape : arrêter les prix du tour 1 face aux 7 concurrents, la répartition des rôles dans
+  `TASKS.md`, et localiser la saisie des prix de transfert.
 

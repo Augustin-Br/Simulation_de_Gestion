@@ -80,8 +80,84 @@ meilleur brouillon.
 6. **Le classement se joue sur le cours de l'action.** Avec un PER de 57, un résultat négatif se répercute
    amplifié sur la capitalisation : c'est le vrai risque du tour, bien plus que le résultat comptable.
 
-## 4. À faire au prochain export
+## 4. Résultats réels du tour d'entraînement (export `tour_00_resultats.xls`)
 
-- Récupérer les résultats réels du tour d'entraînement (`tour_00_resultats.xls`) et comparer prévision / réel.
-- Relever, pour les 7 autres équipes : prix par zone, fonctionnalités, publicité, usines achetées,
-  licences, dette, parts de marché. C'est ce qui dira quelle stratégie gagne.
+### Classement
+
+| Équipe | CA | Résultat net | Volume vendu | Cours | TSR |
+|---|---|---|---|---|---|
+| Marine | 1 545 254 | 311 609 | 6 100 k | 201 | **75 %** |
+| Bleu | 1 466 792 | **409 468** | 5 685 k | 198 | 73 % |
+| Rose | 1 376 122 | 359 311 | 5 400 k | 196 | 72 % |
+| Ocre | 1 672 156 | 156 517 | 5 180 k | 196 | 71 % |
+| Gris | 1 235 126 | 391 039 | 4 310 k | 190 | 66 % |
+| Orange | 1 028 878 | 269 487 | 3 959 k | 171 | 49 % |
+| Rouge | 1 055 208 | 25 809 | 3 324 k | 139 | 22 % |
+| **Vert (nous)** | 1 051 801 | **−231 031** | 3 960 k | **119** | **4 %** |
+
+Nous sommes **derniers sur les deux critères**. Prévision −163 392 k, réel −231 031 k : **−68 M d'écart**.
+
+### Les stratégies, équipe par équipe
+
+| Équipe | Prix USA / Asie / Eur | Fonct. | Pub | Capacité (interne + ST) | Licences | Embauches |
+|---|---|---|---|---|---|---|
+| Vert | 300 / 1 800 / 220 | 2 | 23 180 | 3 960 + 0 | **540 000** | +14 |
+| Rouge | 400 / 2 500 / 200 | 2 | 34 000 | 4 180 + 936 | 265 000 | +103 |
+| Bleu | 300 / 2 000 / 165 | 2 | 33 600 | 4 400 + 2 000 | 0 | +409 |
+| Orange | 280 / 1 995 / 150 | 2 | 29 180 | 3 960 + 0 | 0 | +39 |
+| Gris | 320 / 2 000 / 200 | 2 / 1 / 2 | 21 000 | 4 400 + 0 | 0 | +17 |
+| Ocre | 350 / 1 900 / 210 | 4 / 2 / 4 | 46 000 | 4 180 + 1 000 | 440 000 | +251 |
+| Rose | 270 / 2 150 / 170 | 2 | **56 000** | 4 400 + 1 000 | 0 | +47 |
+| Marine | **250** / 1 900 / 200 | 2 / 1 / 4 | 54 000 | 4 400 + 1 700 | 110 000 | **+811** |
+
+- **Marine — prix cassés + volume maximal.** Prix USA le plus bas (250 USD), 1 700 k sous-traités (dont
+  700 en Asie, ce qui évite le fret de 27 USD), 811 recrutements et 1 006 ingénieurs. 21 % du marché USA,
+  6 100 k unités vendues. Meilleur TSR (75 %).
+- **Bleu — volume et logistique.** 2 000 k sous-traités (1 000 USA + 1 000 Asie), prix Europe agressif
+  (165 EUR, 20 % de part), aucune licence, R&D minimale. Meilleur résultat net (409 468 k).
+- **Rose — publicité et Europe.** Plus grosse pub (56 000 k), prix bas aux USA (270) et en Europe (170) :
+  21 % du marché européen. Erreur : **0 vente en Asie** (1 188 k de demande non servie), son stock étant
+  parti aux USA et en Europe.
+- **Ocre — pari technologique.** Le seul à vendre de la Tech 2 : 352 k unités à 700 USD aux USA (100 % du
+  marché Tech 2, 109 M de marge de contribution), 4 fonctionnalités partout, 440 000 k de licences, R&D
+  la plus lourde après la nôtre. 4ᵉ au TSR malgré un résultat net médiocre.
+- **Gris — frugalité.** Prix élevés (320 / 2 000 / 200), 1 seule fonctionnalité en Asie, **aucune licence,
+  aucune sous-traitance**, R&D 15 148 k. 2ᵉ résultat net (391 039 k), 5ᵉ TSR.
+- **Orange — prix bas mais pas de capacité.** 150 EUR en Europe (2 614 k de demande !) mais seulement
+  438 k servis : 2 175 k de demande européenne perdue. Prix USA 280, pas de sous-traitance.
+- **Rouge — premium raté.** Prix les plus hauts (400 / 2 500 / 200), parts les plus faibles (5 % aux USA),
+  **1 792 k d'invendus** (8 959 k de frais de stock), dette court terme imprévue de 183 519 k, notation
+  dégradée à BBB+. Dernier TSR avant nous.
+- **Vert (nous) — le pari technologique le plus cher, sans le volume.** 540 000 k de licences (51 % du CA),
+  0 sous-traitance, prix intermédiaires, 3 960 k unités. Notre marge de contribution (620 M) a été absorbée
+  à 87 % par la R&D. Notation passée de BBB- à **CCC**, fonds propres USA négatifs (−53 946 k), trésorerie
+  USA à 2 000 k (le minimum), taux d'intérêt 7 % LT / 8 % CT contre 4 % / 5 % pour les autres.
+
+### L'erreur d'allocation la plus coûteuse
+
+Priorités de livraison `USA > Asie > Europe`. L'Asie a absorbé 1 791 k unités (marge 105 USD/unité) pendant
+que l'Europe laissait **991 k de demande non servie** avec une marge de 205 USD/unité. En servant l'Europe
+avant l'Asie : +991 k × (205 − 105) ≈ **+99 M USD de marge**. Le prix européen de 220 EUR était pourtant le
+plus élevé du marché : c'est le marché qu'il fallait servir en priorité.
+
+### Les lois du jeu
+
+1. **Le cours suit le CA + la trésorerie**, pas la marge : le classement de valorisation suit presque
+   exactement cette somme (ratio 2,8 à 3,5). Le volume passe avant la marge unitaire, et les charges qui
+   brûlent du cash sont doublement punies.
+2. **La demande est calculée par le modèle**, pas par notre déclaration : 13,6 % saisi aux USA → 10,7 %
+   obtenu ; 12,6 % en Asie → 19 % ; 10,2 % en Europe → 4 %.
+3. **Le prix est très élastique** : aux USA, 250 USD → 3 469 k vendus, 300 → 1 742 k, 400 → 870 k.
+4. **La sous-traitance coûte 87 USD/unité aux USA** (contre 78 en interne), 107-109 en Asie, plafond
+   1 000 k par zone : c'est le levier de volume le moins cher, et il ne demande aucun capital.
+5. **Les licences ne se remboursent pas en un tour** : les trois meilleurs résultats n'en ont acheté aucune.
+6. **La course à la capacité est lancée** : 6 équipes ont commandé des usines (Rouge +2 USA +1 Asie,
+   Ocre +2/+1, Rose +2 Asie, Marine +2 Asie, Gris +1/+1, Orange +1 Asie). Nous : 0.
+7. **L'impôt est calculé par zone**, sans consolidation : notre perte aux USA (35 %) n'a créé aucun bouclier
+   fiscal, pendant que l'Asie (15 %) et l'Europe (31 %) payaient 47 681 k.
+
+## 5. À faire au prochain export
+
+- Comparer les prix pratiqués par les 7 autres et en déduire le prix d'équilibre du tour 1.
+- Vérifier l'effet des usines commandées (capacité disponible au tour 1).
+- Suivre le cours de l'action et le TSR, seul critère de classement final.

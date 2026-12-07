@@ -1,75 +1,70 @@
 # Répartition des tâches
 
-## Tour d'entraînement 1 — joué, analysé (07/12, 12:00)
+## Tour d'entraînement 1 — joué, résultats analysés (07/12)
 
-Décisions d'équipe enregistrées et dépouillées : `Historique/tour_00_notes.md`, `CONTEXT.md`, `Tour_0/`.
-Prévisionnel retenu : **−163 392 k USD, ventes +17 %** (base : colonne d'Augustin).
-
-- [x] Relever les décisions et le prévisionnel des 5 brouillons individuels.
-- [x] Diagnostic chiffré : baisse de prix USA coûteuse, licence Tech 2 prématurée, aucun levier d'offre.
-- [x] Décision d'équipe enregistrée dans la colonne `Vert` (prix relevés, deux licences, dette +200 000 k).
-- [x] Export Cesim de la situation initiale archivé et renommé (`Historique/tour_00_situation-initiale.xls`).
+- [x] Décision d'équipe enregistrée (colonne `Vert`) et captures archivées dans `Tour_0/`.
+- [x] Export de la situation initiale et export des résultats archivés dans `Historique/`.
+- [x] Analyse complète : `Historique/tour_00_notes.md`, résumé dans `CONTEXT.md`.
 - [ ] Confirmer dans `Planning` que le tour d'entraînement est bien sans effet sur le tour 1.
-- [ ] **Vérifier que la colonne Équipe (`Vert`) est renseignée avant chaque échéance** — elle était vide à
-      11:30 (résultat prévu −319 857 k, −100 % de ventes).
-- [ ] Vérifier l'écart de 29 000 k entre l'EBITDA du compte de résultat (−76 402) et celui du tableau de
-      trésorerie (−47 402) du brouillon de Matthieu.
+- [ ] **Vérifier que la colonne Équipe (`Vert`) est renseignée avant chaque échéance** (elle était vide à
+      11:30 au tour d'entraînement).
+
+**Où nous en sommes : 8ᵉ sur 8.** Résultat net −231 031 k, cours 119 USD, TSR 4 % — contre 75 % pour
+Marine. Cause principale : 540 000 k de licences R&D (51 % du CA) sans le volume qui va avec.
+
+## Tour 1 officiel — ce qu'il faut faire
+
+### 1. Cadrage
+- [ ] Confirmer l'échéance dans `Planning` et le critère de notation (TSR).
+- [ ] Localiser la saisie des **prix de transfert** (page `Logistique` ou `Impôts`) — le coefficient 1,0 est
+      déjà le bon réglage fiscal.
+
+### 2. Prix — viser le volume, pas la marge
+Le cours de l'action suit **CA + trésorerie** : le volume passe avant la marge unitaire.
+- [ ] USA : **250–280 USD** (Marine a vendu 3 469 k à 250, nous 1 742 k à 300, Rouge 870 k à 400).
+- [ ] Europe : **165–200 EUR** (Bleu 165 → 20 % de part ; Rose 170 → 21 % ; notre 220 → 4 %).
+- [ ] Asie : **1 800–1 900 RMB** (nous étions les moins chers à 1 800 et leaders avec 19 %).
+- [ ] Ne jamais laisser un prix au-dessus du marché : c'est du stock ou des ventes perdues (Rouge : 1 792 k
+      d'invendus à 400 USD).
+
+### 3. Capacité — le levier le moins cher
+- [ ] **Sous-traiter 1 000 k aux USA et 1 000 k en Asie** : 87 USD/unité aux USA (contre 78 en interne),
+      107-109 en Asie, et surtout **aucun capital engagé**. C'est ce que tous les gros vendeurs ont fait.
+- [ ] Sous-traiter en Asie évite les 27 USD de fret vers ce marché.
+- [ ] Commander **au moins une usine** (140 000 k aux USA, 160 000 k en Asie, livrée au tour suivant) : six
+      équipes en ont déjà commandé, nous sommes les seuls à zéro.
+- [ ] Utilisation interne 90–100 % : c'est le niveau des gagnants.
+
+### 4. R&D — aucune licence ce tour
+- [ ] **Zéro licence** : les trois meilleurs résultats (Bleu, Gris, Rose) n'en ont acheté aucune. Nos
+      540 000 k ont absorbé 87 % de notre marge de contribution.
+- [ ] Tech 2 en interne uniquement, et seulement si la couverture réseau le justifie (Ocre a payé 440 000 k
+      pour 352 k unités vendues).
+- [ ] Monter l'effectif R&D (Marine : 1 006 ingénieurs, Bleu : 600) plutôt qu'acheter des licences.
+
+### 5. Demande et logistique
+- [ ] La page `Demande` ne sert qu'à budgéter : nos parts saisies (13,6 / 12,6 / 10,2 %) ont donné
+      10,7 / 19 / 4 % en réel. Ne pas y passer de temps, ne pas croire que déclarer plus fait vendre plus.
+- [ ] **Priorité de livraison = marge nette par unité**, recalculée à chaque tour. Au tour d'entraînement,
+      servir l'Asie (105 USD/unité) avant l'Europe (205 USD) a coûté ~99 M.
+- [ ] Surveiller la demande insatisfaite par zone dans `Stocks` : 5 576 k d'Europe non servie dans
+      l'industrie, c'est le marché à prendre.
+
+### 6. Finance
+- [ ] Éviter l'emprunt court terme « imprévu » (Rouge : 183 519 k, notation dégradée).
+- [ ] La dette long terme est moins chère quand la notation est bonne : la nôtre est tombée à **CCC**,
+      taux 7 % LT / 8 % CT contre 4 % / 5 % pour les autres.
+- [ ] Trésorerie > 2 000 k par zone ; la nôtre est à 2 000 k pile aux USA.
+
+### 7. Clôture
+- [ ] Relire `Liste des décisions` et **enregistrer la colonne Équipe** avant l'échéance.
 
 ## Routine après chaque tour
 
 - [ ] Télécharger l'export Cesim et le ranger en `Historique/tour_NN_resultats.xls`.
-- [ ] Écrire `Historique/tour_NN_notes.md` : décisions prises, prévision vs réel, écart expliqué.
-- [ ] Relever chez les 7 concurrents : prix par zone, fonctionnalités, publicité, usines achetées,
-      sous-traitance, licences R&D, dette et dividendes, parts de marché par techno.
-- [ ] Mettre à jour le bilan : gearing, trésorerie par zone, notation de crédit, ROCE vs 9 %,
-      cours de l'action et TSR.
+- [ ] Écrire `Historique/tour_NN_notes.md` : décisions, prévision vs réel, stratégie de chaque concurrent.
+- [ ] Mettre à jour le bilan : gearing, trésorerie par zone, notation, ROCE vs 9 %, cours et TSR.
 - [ ] Mettre à jour `CONTEXT.md` et `DECISIONS.md`, puis commit.
 
-## Tour 1 officiel — ordre de priorité
-
-### 1. Cadrage
-- [ ] Confirmer l'échéance dans `Planning` et le critère de notation (TSR par défaut).
-- [ ] Localiser la saisie des **prix de transfert** (page `Logistique` ou `Impôts`).
-
-### 2. Prix — ne rien céder tant qu'on est en pénurie
-- [ ] Conserver **280 USD / 2 000 RMB / 150 EUR** tant que la demande dépasse la capacité.
-- [ ] Baisse de prix seulement s'il reste des unités invendues (page `Stocks`).
-
-### 3. Demande — cohérente avec la capacité
-- [ ] Croissance réaliste : USA **+17,5 %**, Asie **+27,5 %**, Europe **+8 %** (ne pas saisir 25 % partout).
-- [ ] Part du marché **total** ≈ 11–13 % par zone, pas la part « dans la techno ».
-- [ ] Servir d'abord le marché à la meilleure **marge nette par unité** : USA 202,6 > Asie 142,6 >
-      Europe 120,1 USD aux prix par défaut.
-- [ ] Ne pas déclarer 4× sa capacité : au-delà de ~4 400 k la déclaration n'ajoute rien et masque le diagnostic.
-
-### 4. Capacité — le seul vrai levier risqué
-- [ ] **Sous-traiter jusqu'à 1 000 k aux USA** (118,5 USD/unité pour un prix de 280 → 161 USD de marge).
-- [ ] Commander une **usine** si la demande dépasse durablement la capacité (140 000 k, livrée au tour
-      suivant, 3 129 k de frais fixes) ; l'usine asiatique (160 000 k) seulement si le fret vers l'Asie monte.
-- [ ] Garder l'utilisation interne dans la zone 75–95 % (coût unitaire 77,4 USD à 95 %).
-
-### 5. R&D et RH
-- [ ] **Tech 2 en interne** (250 681 j-h restants, 25 000 j-h/tour) ; pas de licence Tech 2 avant ~40 % de
-      couverture réseau.
-- [ ] Licence de **fonctionnalités Tech 1** plutôt que licence de techno : vendable immédiatement.
-- [ ] Formation remontée à **600 USD/mois** et départs annoncés réalistes (7 %) : la productivité R&D vient
-      de la formation cumulée.
-- [ ] 2 à 3 fonctionnalités maximum, et seulement si on n'est pas saturé (6 USD par unité vendue).
-
-### 6. Marketing
-- [ ] Jamais **0 de publicité en Asie** ; l'Europe seulement si on peut la livrer.
-- [ ] Ciblage cohérent avec les prix pratiqués.
-
-### 7. Logistique, impôts, finance
-- [ ] Priorités de livraison = ordre de marge nette, renseignées par techno et par zone.
-- [ ] **Prix de transfert** entre 1 et 2 (USA 35 % / Asie 15 % / Europe 31 %).
-- [ ] Lever de la **dette long terme** si le résultat est négatif : le tour d'entraînement a fait fondre la
-      trésorerie de 109 587 à 15 141 k sans aucune marge de manœuvre.
-- [ ] Trésorerie > 2 000 k USD par zone ; dividende seulement si le cash le permet.
-
-### 8. Clôture
-- [ ] Relire `Liste des décisions` et **enregistrer la colonne Équipe** avant l'échéance.
-- [ ] Consigner les écarts constatés dans `CONTEXT.md`.
-
 ## Rôles
-- [ ] Répartir : demande/production, R&D/RH, marketing, finance/impôts, saisie et enregistrement final.
+- [ ] Répartir : prix/demande, production/capacité, R&D/RH, finance, saisie et enregistrement final.

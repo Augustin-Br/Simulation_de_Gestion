@@ -36,3 +36,23 @@
 - **Les fonctionnalités se paient à l'unité vendue** (6 USD/fonctionnalité) : sur un marché saturé, chaque
   fonctionnalité payée est une perte sèche (3 × 4 180 k × 6 = 75 240 k).
 - **Toujours enregistrer la colonne Équipe** : une colonne vide se calcule à 0 % de part de marché.
+
+## Règles confirmées par les résultats réels du tour d'entraînement
+
+- **Le volume passe avant la marge unitaire.** Le cours de l'action suit presque exactement `CA + trésorerie`
+  (ratio 2,8 à 3,5 sur les 8 équipes) : c'est le volume qui fait la valorisation, pas le taux de marge. Nous
+  sommes derniers (cours 119, TSR 4 %) avec le plus faible volume et la plus grosse charge R&D.
+- **Prix bas assumé** : 250-280 USD aux USA, 165-200 EUR en Europe, 1 800-1 900 RMB en Asie. Vérifié :
+  250 → 3 469 k vendus, 300 → 1 742 k, 400 → 870 k (plus 1 792 k d'invendus).
+- **Sous-traiter au maximum (1 000 k par zone) avant d'acheter des usines** : 87 USD/unité aux USA contre
+  78 en interne, sans capital engagé. Tous les gros vendeurs l'ont fait, nous pas.
+- **Zéro licence R&D** tant que le volume n'est pas là : 540 000 k chez nous contre 0 chez les trois
+  meilleurs résultats. Les licences coûtent deux fois — résultat et trésorerie.
+- **La page `Demande` est une estimation budgétaire, pas une décision.** Vérifié : 13,6 % saisi aux USA →
+  10,7 % obtenu ; 12,6 % en Asie → 19 % ; 10,2 % en Europe → 4 %.
+- **Priorité de livraison = marge nette par unité**, recalculée à chaque tour. Servir l'Asie (105 USD/unité)
+  avant l'Europe (205 USD) a coûté ~99 M USD.
+- **L'impôt est calculé par zone, sans consolidation** : une perte aux USA ne compense pas les bénéfices
+  Asie/Europe. Ne pas compter sur les pertes pour réduire l'impôt du tour.
+- **La notation de crédit est un actif** : passée de BBB- à CCC, nos taux sont à 7 % / 8 % contre 4 % / 5 %
+  pour les concurrents. Éviter l'emprunt court terme imprévu.
