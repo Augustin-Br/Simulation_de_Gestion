@@ -223,14 +223,23 @@ couverture, personne n'achète, même avec la meilleure offre. Les réseaux se d
 zones denses ; une techno nouvelle est jugée plus attractive à caractéristiques égales. Développer toutes
 les technologies est trop coûteux : il faut **choisir une trajectoire**.
 
-**3. La capacité est rigide et la production est pilotée par la demande.**
-- 2 zones de production (USA, Asie) × 2 lignes maximum = **4 lignes**, et **4 technologies différentes
-  productibles au plus** simultanément.
-- Les usines sont au départ uniquement aux USA. Un investissement met **deux tours** à être opérationnel →
-  toute décision de capacité doit être prise avec 2 tours d'avance.
-- Pas de stocks dans le cas Mobile par défaut : si la demande est surestimée, la production est réduite
-  automatiquement avec une **pénalité de 5 à 10 %** sur les coûts ; si elle est sous-estimée, la production
-  **n'augmente pas** et les ventes sont perdues.
+**3. La capacité est rigide et la production se décide avant de connaître la demande.**
+- 2 zones de production (USA, Asie), 4 lignes au maximum, **4 technologies différentes productibles au
+  plus** simultanément.
+- Dans notre session : **8 usines au départ, toutes aux USA** (64 usines dans l'univers, soit 8 par équipe),
+  **550 k unités de capacité chacune → 4 400 k unités**. Une usine supplémentaire coûte **140 000 k USD**
+  aux USA et **160 000 k USD** en Asie, avec **mise en service au tour suivant** (paramètre de session, plus
+  rapide que le délai de deux tours décrit dans le guide). Frais fixes par usine : 3 129 k USD (USA) /
+  6 000 k USD (Asie). La revente d'une usine rapporte 84 000 k USD aux USA et **0 en Asie** : on ne
+  récupère pas son investissement, mieux vaut ne pas surdimensionner.
+- **Les stocks sont activés dans notre session** (contrairement au réglage par défaut du cas) : la
+  production non vendue reste en stock, valorisée au coût, avec un **coût d'opportunité du capital de 9 %**
+  et des **frais de gestion de 10 USD/unité aux USA et 7 USD en Asie**. La demande non servie est perdue.
+  Conséquence : on ne produit plus « au plus près » de la demande, il faut arbitrer stock vs rupture, et
+  surveiller la page `Stocks` (stocks prévisionnels, demande insatisfaite, arbitrage coût de stock vs marge
+  perdue).
+- Si les stocks étaient désactivés (autre paramétrage) : surproduction → production réduite d'office avec
+  **pénalité de 5 à 10 %** ; sous-production → ventes perdues sans rattrapage.
 - Coût unitaire fonction du taux d'utilisation : minimum vers **75–85 %** (multiplicateur ≈ 1,00) ; 1,045 à
   100 % ; 1,15 à 20 % comme à 120 %. **Minimiser le coût unitaire ne maximise pas forcément le profit** :
   il faut arbitrer avec le volume vendu et la marge.
@@ -283,23 +292,88 @@ pour l'Asie.
 - Les frais R&D sont répartis entre zones **au prorata du nombre d'usines** (ex. 10 USA + 2 Asie → 10/12
   et 2/12).
 
-### Modules : ce qui est actif dans notre session
+### Menus réellement disponibles (relevé sur les captures du 07/12/2026)
 
-Le cas Mobilé par défaut désactive stocks, RH, ESG/RSE ; l'instructeur doit les activer. **Constaté sur
-notre session** (fichiers `tutoriel.md`, `Note_visio.md`, `Captures_plateforme/`) :
+Barre de décisions : `Tutoriel` · `Conditions de marché` · `Demande` · `Production` (sous-onglets
+`Planning`, `Stocks`, `Investissements`) · `RH` · `R&D` · `Marketing` (onglets USA / Asie / Europe) ·
+`Logistique` · `Finance` · `Prévisionnel financier`.
 
-- **RH activé** (étape 6 du tutoriel de la session : « gérer la capacité de votre département R&D ») →
-  la R&D interne se pilote en effectif ainsi qu'en budget ; il faut synchroniser projets et jours-homme.
-- **Trois décisions RH par tour** : effectif, salaire mensuel, budget formation mensuel. Rotation ←
-  salaire, formation, performance de l'entreprise, taux d'occupation ; productivité ← attractivité
-  salariale, formation cumulée, faible turnover.
-- **Achats/RSE** : 5 fournisseurs de composants notés étoiles (éthique, durabilité) à prix différents ;
-  changer de fournisseur a un coût fixe ; des études indépendantes permettent d'anticiper les évolutions.
-  À confirmer selon que la page `Achats` est visible ou non.
-- **ESG complet** (si présent) : énergie renouvelable, recyclabilité, amélioration des process (moins de
-  CO2/énergie/eau mais coûts ou capacité en hausse), priorités de formation, politiques de travail,
-  service client/garantie/protection des données (sanctions en % du CA), certifications conditionnées à la
-  performance ESG réelle. Le ciblage marketing « développement durable » remplace alors « visibilité ».
+- **Stocks : activés.** Page `Stocks` complète (stocks par techno et par zone, stocks prévisionnels,
+  demande insatisfaite) + `Gestion des stocks` (valeur du stock, coût d'opportunité du capital, frais de
+  gestion) + graphiques d'arbitrage « frais de gestion vs marges perdues sur ventes non réalisées ».
+- **RH : activés.** `Effectifs et coûts` (personnel, départs volontaires, recrutements/licenciements,
+  salaire mensuel, budget formation mensuel, jours-homme disponibles et alloués) + coûts détaillés.
+- **Achats / RSE et ESG : pas de page visible** dans ces captures → très probablement désactivés chez nous
+  (contrairement à ce que laissait penser la description du cas). À confirmer : si `Achats` n'apparaît pas
+  dans la barre, la sélection de fournisseurs n'existe pas dans cette session.
+- **Prix de transfert** : le tutoriel de la session le rattache à l'étape Logistique (« déterminer votre
+  politique de prix de transfert afin d'optimiser le paiement des impôts ») ; non visible sur la capture
+  (bas de page ou page `Impôts`) → **à localiser avant le tour 1**.
+- Le `Prévisionnel financier` s'ouvre en haut à droite de chaque page et contient compte de résultat,
+  bilan (Global / USA / Asie / Europe) et `Ratios`.
+
+### État initial chiffré (tour 0, avant le tour 1)
+
+Marchés — demande totale, notre part et prix par défaut :
+
+| Marché | Demande totale (k unités) | Notre part | Prix par défaut | Publicité | Ventes dernier tour | Demande non servie |
+|---|---|---|---|---|---|---|
+| USA | 14 432 | 12,5 % | 280 USD | 5 580 k USD | 1 804 k | 0 |
+| Asie | 8 048 | 12,5 % | 2 000 RMB | 16 000 k USD | 1 006 k | 0 |
+| Europe | 16 312 | 12,5 % | 150 EUR | 7 600 k USD | 814 k | **1 225 k** |
+
+- **8 équipes** par univers (12,5 % chacune) ; **8 usines par équipe**, 64 usines dans l'industrie, toutes
+  aux USA, **0 en Asie**. Capacité de l'industrie ≈ 35 200 k unités pour une demande USA de 14 432 k →
+  **surcapacité massive** : la croissance du marché et la prise de parts comptent plus que la course à la
+  capacité.
+- Prix saisis dans la **devise locale** (USD / RMB / EUR), pas en dollars.
+
+Compte de résultat du dernier tour (k USD) : CA 929 339 ; coûts de production variables 448 167 ;
+fonctionnalités 43 488 ; transport et tarifs 31 900 ; R&D 16 610 ; publicité 29 180 ; administration
+86 668 ; **total 656 013** ; EBITDA 273 326 ; amortissements 144 000 ; EBIT 129 326 ; résultat financier
+net **+40 288** (produit) ; RCAI 89 038 ; impôt 28 942 ; **résultat net 60 096**. Coût de production moyen
+Tech 1 : **124 USD/unité** (448 167 / 3 624 k unités).
+
+Structure financière : dette long terme 509 789 k USD ; trésorerie 109 587 k USD ; **30 millions d'actions**
+(nominal 10 USD) ; **cours de l'action 114,29 USD** (prix d'émission et de rachat identiques) → capitalisation
+≈ 3,43 Md USD. **C'est le point de départ du TSR** : tout se juge par rapport à ce cours et aux dividendes
+versés ensuite.
+
+Paramètres économiques relevés :
+
+| Paramètre | Valeur |
+|---|---|
+| Fiscalité | USA 35 %, Asie 15 %, Europe 31 % |
+| Taux d'intérêt du marché | long terme 4,0 % ; court terme USA 5,0 % / Asie 5,5 % / Europe 4,5 % |
+| Taux effectifs (page Finance) | long terme 7,0 % ; court terme 8,0 % (prime de levier) |
+| Coût du capital | 9,0 % |
+| Trésorerie minimale | 2 000 k USD **par zone** (USA, Asie, Europe) |
+| Change | 1 RMB = 0,1235 USD ; 1 EUR = 1,3968 USD (contre 1,4400 au tour précédent, soit −3 %) |
+| Transport + douane par unité | USA→Asie **27** (15 + 12) ; USA→Europe **12** (9 + 3) ; Asie→USA 22 (15 + 7) ; Asie→Europe 8 (5 + 3) |
+| Frais fixes d'administration | 35 000 k USD USA / 10 000 k Asie / 10 000 k Europe, + 6 000 k par usine |
+| Coût d'une fonctionnalité | 6 USD/unité, toutes zones |
+| Sous-traitance | 118,5 USD/unité aux USA, 145,5 en Asie ; **1 000 k unités max par zone et par tour** |
+
+R&D et RH à l'état initial :
+
+- **200 ingénieurs**, 250 jours-homme par employé et par an → **50 000 j-h disponibles par tour** ;
+  salaire 4 000 USD/mois ; budget formation 300 USD/mois (contre 600 au tour précédent) ; rotation
+  volontaire 7 % (moyenne du marché 7 %) ; **coût par jour-homme 317 USD** ; coûts RH du tour : salaires
+  13 714 k, formation 720 k, autres coûts R&D 1 400 k, total 15 834 k.
+- Coût d'un recrutement 4 k USD ; licenciement 12 / 15 / 20 k USD selon la tranche (10–20 %, 20–50 %, > 50 %).
+- **Travail nécessaire pour développer** : +1 fonctionnalité sur Tech 1 = 24 394 j-h ; **Tech 2 de zéro =
+  250 681 j-h** ; Tech 3 = 525 642 ; Tech 4 = 1 901 482. À 50 000 j-h/tour, Tech 2 demande ~5 tours et
+  Tech 3 ~10 tours : **Tech 3 et Tech 4 sont hors de portée en 7 tours sans licences ni embauches massives**.
+- Tech 1 est développée à 100 % avec **2 fonctionnalités** (3 possibles) ; Tech 2 est entamée (≈ 13 %,
+  25 % au tour suivant).
+- Couverture réseau : Tech 1 ≈ 75–100 % dès le tour 0 dans les trois zones ; Tech 2 démarre vers le tour 1–2
+  et monte à ~80 % vers le tour 8 ; Tech 3 reste faible jusqu'au tour 5–6 ; Tech 4 n'arrive qu'en fin de jeu.
+
+**Premier arbitrage chiffré, à vérifier** : produire aux USA et exporter en Asie revient à 79 + 27 = 106 USD
+l'unité, soit exactement le coût de revient d'une unité produite en Asie (106 USD). L'usine asiatique coûte
+20 000 k USD de plus à construire et 6 000 k de frais fixes contre 3 129 k. À court terme, **l'implantation
+en Asie ne se justifie donc pas par le coût unitaire** : elle se justifie par la capacité disponible, la
+pente de la courbe d'apprentissage asiatique et la protection contre de nouvelles hausses de droits de douane.
 
 
 ### Lire les résultats comme un diagnostic
@@ -358,22 +432,25 @@ Sources : `Note_visio.md` (notes de la visio d'équipe), `Conditions_de_Marche.m
 - **Cases bleues = estimations, jamais utilisées dans le calcul** (« le bleu c'est du fantasme ») : ne pas
   y mettre de décisions en croyant agir, et ne pas confondre avec les cases blanches.
 - Effets d'expérience **transmis entre zones** (cf. mécanique n°4).
-- Note de visio à vérifier : « ne pas investir dans plus de 3–4 usines par tour, au moins jusqu'au tour 4 »,
-  la demande étant forte au début. Le plafond structurel est de 2 lignes par zone (4 au total), avec
-  **deux tours de délai** entre décision et mise en service — l'important est de ne pas surdimensionner
-  avant d'avoir une idée fiable de la demande.
+- Capacité : **8 usines de 550 k unités**, toutes aux USA, **1 seul tour de délai** pour une capacité
+  additionnelle (paramètre de session, cf. état initial chiffré). La note de visio « ne pas investir dans
+  plus de 3–4 usines par tour » se lit donc comme un garde-fou de prudence : à 140 000 k USD l'usine et
+  avec une industrie déjà en surcapacité (35 200 k de capacité pour 14 432 k de demande aux USA), mieux
+  vaut investir au rythme de la demande observée qu'anticiper large.
 
 ### Conditions de marché du tour en cours
 
 - **Croissance de la demande annoncée** : Asie **25–30 %**, Europe **6–10 %**, USA **15–20 %** — nettement
   au-dessus des prévisions « moyennes » de la description du cas. Les consommateurs attendent une baisse
   des prix après la fin de l'entente.
-- **Tarifs douaniers USA → Asie : 12 USD/unité contre 7 USD l'an dernier** (+5 USD). Coûts de production
-  inchangés. Conséquence directe : exporter depuis les USA vers l'Asie coûte 5 USD de plus par unité →
-  renforce l'intérêt d'une capacité de production locale en Asie, à mettre en regard du coût et du délai
-  de construction et de la courbe d'apprentissage.
+- **Droits de douane USA → Asie : 12 USD/unité contre 7 USD** l'an dernier (+5). Avec 15 USD de fret,
+  la livraison depuis les USA coûte **27 USD/unité**, soit ~11 % du prix de vente asiatique (2 000 RMB
+  ≈ 247 USD). Coûts de production inchangés. Ordre de grandeur : USA 79 + 27 = 106 USD contre 106 USD
+  produits en Asie → l'écart de coût est aujourd'hui nul (cf. arbitrage chiffré ci-dessus), mais il
+  s'aggrave de 5 USD à chaque nouvelle hausse de tarif.
 - **Fiscalité Europe : impôt sur les sociétés harmonisé à 31 %** dans toute l'UE ; crainte d'une hausse
-  supplémentaire et d'une **baisse de l'euro** annoncée.
+  supplémentaire. L'euro est passé de **1,4400 à 1,3968 USD (−3 %)** sur le tour : les revenus européens
+  rapportés en dollars baissent mécaniquement, et une poursuite de la baisse est annoncée.
 - **Alerte produit sur la Technologie 2** : une étude de Tecno Analytics sur 100 utilisateurs européens et
   100 asiatiques conclut que la Tech 2 « rend les gens dingues » ; deux semaines après l'expérience,
   presque tous présentaient des symptômes de rejet (nausées, dépression, insomnie, perte d'appétit et de
@@ -384,11 +461,11 @@ Sources : `Note_visio.md` (notes de la visio d'équipe), `Conditions_de_Marche.m
 ## État actuel
 
 - Dépôt partagé initialisé (`main`), travail en cours à plusieurs : `CONTEXT.md`, `Conditions_de_Marche.md`,
-  `tutoriel.md`, `Note_visio.md` et `Captures_plateforme/` (23 captures de l'interface, non encore dépouillées).
-  `.gitignore` protège déjà clés et secrets.
+  `tutoriel.md`, `Note_visio.md` et `Captures_plateforme/` (23 captures d'interface, dépouillées et
+  intégrées ci-dessus : menus réels, paramètres, état initial chiffré). `.gitignore` protège déjà clés et secrets.
 - Contexte documenté à partir des PDF (07/12/2026) puis enrichi avec le fonctionnement officiel de la
-  plateforme Cesim Global Challenge (guide FR, présentation GC, principes de valorisation) et avec les
-  paramètres réels de la session (7 tours, RH activé, conditions de marché du tour).
-- Prochaine étape : dépouiller `Captures_plateforme/` pour figer l'état initial chiffré (capacité, prix,
-  parts, cours de l'action, fournisseurs), puis écrire le plan d'action et la répartition des rôles dans `TASKS.md`.
+  plateforme Cesim Global Challenge (guide FR, présentation GC, principes de valorisation), les paramètres
+  réels de la session (7 tours, stocks et RH activés, conditions de marché) et le relevé de l'interface.
+- Prochaine étape : localiser la saisie des prix de transfert, fixer la stratégie tour 1 (technos,
+  capacité, prix, publicité) et la répartition des rôles dans `TASKS.md`.
 
