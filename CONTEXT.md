@@ -725,3 +725,38 @@ Trois erreurs à corriger avant l'échéance :
 2. **Licence Tech 2 (265 000 k)** pour 41 M de marge ce tour, alors que 900 ingénieurs permettent de la
    développer en interne en 1 à 2 tours.
 3. **50 000 j-h sur Tech 4** (1 680 716 j-h nécessaires, soit 3 % de progression) : à basculer sur Tech 2/3.
+
+## Tour 1 — comparaison des cinq colonnes (`Tour_1/comparaison_tour1.png`, 14:39)
+
+| Décision | Vert (équipe) | Adam | Augustin | Oscar | Matthieu |
+|---|---|---|---|---|---|
+| **Résultat prévu, k USD** | **−160 710** | **394 705** | **460 920** | **463 139** | **264 599** |
+| Évolution des ventes | +17 % | +82 % | +76 % | +76 % | +56 % |
+| Capacité USA ligne 1 | 90 % | 100 % | 100 % | 100 % | 90 % |
+| Sous-traitance USA / Asie | 0 / 0 | 1 000 / 1 000 | 1 000 / 1 000 | 1 000 / 1 000 | 1 000 / 1 000 |
+| Usines achetées USA / Asie | 0 / 0 | 1 / 1 | 0 / **2** | 0 / **2** | 1 / 0 |
+| Ingénieurs | 200 | 1 000 | 600 | 600 | 900 |
+| Salaire / formation | 4 000 / 600 | 5 000 / 800 | 4 300 / 800 | 4 700 / 700 | 4 565 / 600 |
+| J-h Tech 1 / Tech 2 | 0 / 0 | 0 / 250 000 | 24 394 / 125 606 | 24 394 / 125 606 | 0 / 225 000 |
+| Licence Tech 1 | 5 fonct. | 2 fonct. | **aucune** | **aucune** | 3 fonct. |
+| Licence Tech 2 | tech+1 | **aucune** | **aucune** | **aucune** | **aucune** |
+| Prix USA / Asie / Europe | 300 / 1 800 / 220 | 320 / 1 600 / 220 | 260 / 1 900 / 185 | 260 / 1 900 / 185 | 270 / 1 850 / 180 |
+| Pub USA / Asie / Europe | 5 580 / 10 000 / 7 600 | 10 000 / 1 000 / 7 000 | 13 000 / 8 000 / 11 000 | 13 000 / 8 000 / 11 000 | 12 000 / 10 000 / 10 000 |
+| Fonctionnalités USA / Europe | 2 / 2 | 4 / 4 | 2 / 2 | 2 / 2 | 2 / 2 |
+| Priorité USA Tech 1 | USA>Asie>Eur | USA>Asie>Eur | USA>Eur>Asie | USA>Eur>Asie | USA>Eur>Asie |
+| Transferts internes | 0 | Eur→USA −200 000 | 0 | 0 | Asie −120 000 · Eur −70 000 |
+
+- **La colonne Équipe n'a pas été mise à jour** : elle est encore au jeu de décisions du tour d'entraînement
+  (0 sous-traitance, 0 usine, 2 licences) et affiche **−160 710 k**. Clôturer là donnerait le pire résultat
+  des cinq colonnes, à ~620 000 k du meilleur.
+- **Les trois meilleures colonnes ont zéro licence** et 100 % de capacité + 2 000 k sous-traités. C'est la
+  confirmation des résultats du tour d'entraînement.
+- **Oscar et Augustin sont quasi identiques** (écart 2 219 k, soit 0,5 %) : mêmes prix, mêmes usines en Asie,
+  600 ingénieurs, aucune licence.
+- **Matthieu est 198 000 k derrière Oscar** pour trois raisons : une licence Tech 1 de 3 fonctionnalités
+  (~165 000 k), 300 ingénieurs de plus (~31 000 k) et une capacité à 90 % au lieu de 100 % (−440 k unités).
+- **Adam est le plus faible des trois** : prix Asie cassé à 1 600 RMB avec la publicité coupée à 1 000 k —
+  incohérent, et il ne récupère pas la demande.
+- **Seul Matthieu a traité le financement** (rapatriement de 190 000 k). Les deux colonnes à 2 usines en Asie
+  (320 000 k de capex pour une zone qui démarre à 2 000 k de trésorerie) devront financer au tour 2 : sans
+  transfert interne, la plateforme contractera un emprunt court terme imprévu.
