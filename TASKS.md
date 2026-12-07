@@ -1,5 +1,6 @@
 # Répartition des tâches
 
+<<<<<<< HEAD
 ## Tour 1 — terminé, **1ᵉʳ au TSR (77 %)**
 
 - [x] Décisions saisies et enregistrées dans la colonne Équipe.
@@ -76,3 +77,27 @@ prix 10 % en dessous).
 
 ## Répartition des rôles
 - [ ] Demande/production · R&D/RH · marketing/prix · finance/logistique · saisie et enregistrement final.
+=======
+## Tour 1 — à faire avant l'échéance de 16h00
+
+- [ ] P1 (demande & prix) : saisir croissance 13 / 30 / 8 et parts 15,5 / 15,0 / 15,5 ; prix 260 / 1 900 / 185 ; pub 13 000 / 8 000 / 11 000 ; 2 fonctionnalités partout.
+- [ ] P2 (opérations) : USA ligne 1 à 100 % ; sous-traitance 1 000 k USA + 1 000 k Asie ; +1 usine en Asie ; priorités de livraison 1. USA, 2. Europe, 3. Asie.
+- [ ] P3 (R&D & RH) : 600 ingénieurs, salaire 4 000, formation 800 ; Tech 1 = 24 394 j-h, Tech 2 = 125 606 j-h ; aucune licence.
+- [ ] P4 (finance) : prix de transfert 1,0 ; dette 0 ; dividende 0 ; vérifier la trésorerie > 2 000 k dans les trois zones.
+- [ ] Vérifier le prévisionnel : EBITDA attendu ~797 M, résultat net ~469 M, EPS ~15,6.
+- [ ] Enregistrer dans la colonne Équipe et contrôler que la colonne Vert n'affiche plus −163 M.
+
+## Après chaque échéance
+
+- [ ] Exporter les résultats (Excel) et les déposer dans le dépôt sous `resultats_tourN.xls`.
+- [ ] Extraire les chiffres du protocole §5 de `STRATEGIE.md` et recalculer les élasticités.
+- [ ] Remplir la ligne correspondante du journal des tours dans `STRATEGIE.md`.
+- [ ] Mettre à jour `DECISIONS.md` pour toute décision nouvelle, puis committer.
+
+## Tour 2 — préparé d'avance
+
+- [ ] 3e fonctionnalité : 3 en Asie, 3 en Europe, 2 aux USA.
+- [ ] Tech 2 : ligne de production, prix 600-700 USD, pub, part de marché — sinon 125 606 j-h perdus.
+- [ ] Baisser les prix de 5 à 10 USD si les prix moyens du secteur reculent.
+- [ ] Décider de la 2e usine asiatique selon la demande réelle du tour 1.
+>>>>>>> 46b2b80 (Stratégie validée tour 1, modèle de demande calibré et playbook réutilisable)
