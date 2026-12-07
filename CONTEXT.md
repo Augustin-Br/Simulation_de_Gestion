@@ -1,5 +1,13 @@
 # Contexte du projet
 
+> **Résumé exécutif (après le tour 1, 07/12/2026)** — 7 tours officiels, 8 équipes, critère de classement :
+> **TSR** (cours + dividendes). Nous sommes **1ᵉʳ au TSR avec 77 %** : cours 202 USD (contre 114,29 au
+> départ), résultat net 397 643 k USD, CA 1 603 205 k, capitaux propres 858 738 k, notation **AA-**,
+> aucune dette court terme. La stratégie gagnante est **volume + cash** : prix bas, 100 % de capacité
+> interne, 2 000 k sous-traités, 1 000 ingénieurs, pas de licence chère, fonctionnalités à 3-4.
+> Il reste 6 tours. Prochaine bascule : **Tech 2** quand la couverture réseau atteint 30-50 % (tour 3).
+> Détail du tour 1 et stratégies des 7 concurrents : `Historique/tour_01_notes.md`. Plan : `TASKS.md`.
+
 ## Objectif
 
 Simulation de gestion Cesim « Global Challenge » — cas **Mobilé Inc.** (industrie du terminal mobile).
@@ -212,14 +220,26 @@ Le critère de référence est le **cumulative total shareholder return**, annua
 
 **1. La demande est calculée par le modèle de marché ; la page `Demande` ne sert qu'à budgéter.**
 Sur la page `Demande`, la croissance et la part de marché sont des **estimations** (cases bleues) : elles
-construisent le prévisionnel et le plan de production, elles ne fixent pas les ventes. La demande réelle est
-calculée par la plateforme à partir de nos prix, fonctionnalités, publicité et technologies disponibles,
-face aux concurrents. **Vérifié au tour d'entraînement** : nous avions saisi 13,6 % aux USA et obtenu
-10,7 % ; 12,6 % en Asie et obtenu 19 % ; 10,2 % en Europe et obtenu 4 %. Surestimer sa part ne fait donc
-pas vendre plus — ça ne fait que fausser le prévisionnel. Méthode de saisie (pour le budget) : estimer la
-croissance totale du marché → répartir entre technologies → estimer notre part **dans chaque technologie**,
-puis la convertir en part du marché total (Techno 1 = 60 % du marché, on vise 20 % de cette techno →
-saisir 60 % × 20 % = **12 %**).
+construisent le prévisionnel et le plan de production, elles ne fixent pas les ventes. Méthode de saisie
+(pour le budget) : estimer la croissance totale du marché → répartir entre technologies → estimer notre part
+**dans chaque technologie**, puis la convertir en part du marché total (Techno 1 = 60 % du marché, on vise
+20 % de cette techno → saisir 60 % × 20 % = **12 %**).
+
+**La vraie formule (vérifiée au tour 1)** : la plateforme calcule un **coefficient de demande** par équipe,
+somme de cinq effets mesurés **par rapport à la moyenne du marché**, puis répartit la demande totale avec.
+Capture de référence : `Captures_plateforme/effets-sur-la-demande-tech1.png`.
+
+```
+coefficient = effet prix + effet publicité + effet fonctionnalités
+            + effet « promotion des technologies » + effet part de marché du tour précédent
+```
+
+Valeurs mesurées au tour 1 (Tech 1) : prix de −39 % (Ocre à 350 USD) à +35,5 % (Marine à 250) ;
+publicité ±5 % ; **fonctionnalités : 2 = −11 %, 3 = +4,6 %, 4 = +17,4 %** ; promotion des technologies ±6 % ;
+part de marché du tour précédent = 0 au tour 1, mais **elle compte à partir du tour 2** (effet cumulatif).
+La somme des coefficients des 8 équipes fait **zéro** : c'est un jeu à somme nulle, on ne crée pas de
+demande, on prend celle des autres. Conséquences : baisser le prix rapporte beaucoup, les fonctionnalités
+sont un levier majeur et sous-estimé, et gagner une part de marché au tour N rapporte encore au tour N+1.
 
 **2. La couverture réseau n'est pas une prévision de demande.**
 Elle indique la part de la population réellement équipée par technologie, marché par marché. Hors
@@ -662,6 +682,54 @@ le jeu.
 | 5-6 | Tech 3 | Licence Tech 3 quand la couverture dépasse 40 %, prix premium, Tech 1 abandonnée |
 | 7 | Récolte | Volume et cours de l'action : c'est le TSR final qui compte |
 
+## Tour 1 — résultats réels (export `Historique/tour_01_resultats.xls`)
+
+Détail complet, stratégies des 8 équipes et leçons : `Historique/tour_01_notes.md`.
+
+**Nous sommes 1ᵉʳ au TSR sur 8 : 77 %** (cours 114,29 → **202 USD**, capitalisation 3,43 → 6,06 Md USD).
+
+| Rang | Équipe | CA | Résultat net | Cours | TSR |
+|---|---|---|---|---|---|
+| **1** | **Vert (nous)** | 1 603 205 | 397 643 | **202** | **77 %** |
+| 2 | Bleu | 1 593 510 | 346 509 | 198 | 74 % |
+| 2 | Ocre | 1 762 278 | 181 028 | 199 | 74 % |
+| 4 | Rose | 1 442 191 | **417 391** | 197 | 73 % |
+| 4 | Marine | 1 503 397 | 342 194 | 198 | 73 % |
+| 6 | RedWiko | 1 443 373 | 392 105 | 196 | 71 % |
+| 7 | Orange | 1 489 045 | 272 906 | 189 | 65 % |
+| 8 | Gris | 1 195 485 | 332 279 | 177 | 55 % |
+
+Notre compte de résultat : CA 1 603 205 ; **EBITDA 664 551** (41 %) ; EBIT 542 151 ; charges financières
+8 631 ; impôt 135 877 ; **RN 397 643**. Bilan : trésorerie 550 666 ; capitaux propres **858 738** ; dette
+long terme 459 789 (50 000 remboursés) ; **dette court terme 0** ; **notation AA-** (contre BBB-) ;
+**gearing −11 %** ; ROCE 47 % ; PER 15 ; BNPS 13 USD.
+Volumes : USA 1 885 k à 299 USD (12 %), Asie 2 009 k à 1 800 RMB (19 %), Europe 2 032 k à 209 EUR (12 %) ;
+stocks 474 k seulement.
+
+### Ce que le tour 1 valide
+
+1. **Volume + cash = valorisation.** 1ᵉʳ au TSR sans le meilleur résultat net : le marché paie le CA et la
+trésorerie, pas la marge.
+2. **La sous-traitance au plafond (1 000 k par zone) est le meilleur levier de capacité** : 2 000 k de
+volume pour zéro capital, contre 140 000 k par usine.
+3. **L'embauche massive est rentable** : 1 000 ingénieurs pour 157 102 k de R&D, contre 508 116 k chez Ocre
+qui achète des licences et finit avec un découvert de 71 611 k.
+4. **Les fonctionnalités valent leur prix** : 2 → 4 = +28 % de demande pour 12 USD par unité. Nous étions à 3
+   (+4,6 %) ; passer à 4 est la première optimisation du tour 2.
+5. **Le rapatriement de trésorerie évite l'emprunt d'urgence** : notre dette court terme est nulle, Ocre
+   en a 71 611 k et sa zone USA est tombée à 2 000 k.
+6. **Attention aux stocks** : Gris (1 565 k) et Bleu (923 k) ont surproduit ; 5 203 k de stocks dans
+   l'industrie annoncent une surcapacité et une guerre des prix.
+
+### Tour 2 — ce qui change
+
+- Les **2 usines asiatiques** commandées au tour 1 arrivent : +1 100 k de capacité, 320 000 k à financer.
+- Les 7 autres équipes ont commandé **24 usines au total** (+13 200 k de capacité industrielle) : la
+  pénurie va se réduire et les prix baisser.
+- La **part de marché du tour 1 entre dans le calcul de la demande du tour 2** : notre 13 % nous avantage.
+- La **couverture réseau Tech 2** monte vers 30-50 % au tour 3 : il faut décider maintenant du lancement
+  (Ocre vend sa Tech 2 à 550 USD, soit 100 % de ce marché, mais sur 370 k unités seulement).
+
 ## Situation initiale chiffrée (export Cesim `tour_00_situation-initiale.xls`)
 
 Les 8 équipes démarrent strictement à l'identique. Détail complet dans `Historique/tour_00_notes.md`.
@@ -683,20 +751,18 @@ Les 8 équipes démarrent strictement à l'identique. Détail complet dans `Hist
 
 ## État actuel
 
-- Dépôt partagé initialisé (`main`), travail en cours à plusieurs : `CONTEXT.md`, `Conditions_de_Marche.md`,
-  `tutoriel.md`, `Note_visio.md`, `Captures_plateforme/` (23 captures de l'interface), `Tour_0/`
-  (12 captures du tour d'entraînement) et `Historique/` (export Cesim de la situation initiale, notes par
-  tour, convention de nommage). `.gitignore` protège clés et secrets.
-- Contexte documenté à partir des PDF (07/12/2026) puis enrichi avec le fonctionnement officiel de la
-  plateforme Cesim Global Challenge, les paramètres réels de la session (7 tours, stocks et RH activés,
-  conditions de marché) et le relevé de l'interface.
-- Tour d'entraînement joué et analysé : **8ᵉ sur 8** (résultat net −231 031 k, cours 119 USD, TSR 4 %).
-  Les 8 stratégies sont décrites dans `Historique/tour_00_notes.md` et résumées ci-dessus.
-- Le classement de valorisation suit le **volume** (CA + trésorerie), pas la marge : la stratégie du tour 1
-  est donc prix bas + capacité maximale (sous-traitance 1 000 k par zone, au moins une usine) + zéro licence
-  + priorité de livraison recalculée sur la marge nette par unité.
-- Prochaine étape : arrêter les prix du tour 1 face aux 7 concurrents, la répartition des rôles dans
-  `TASKS.md`, et localiser la saisie des prix de transfert.
+- **Tour 1 terminé, 1ᵉʳ au TSR (77 %)**. Résultats complets dans `Historique/tour_01_notes.md` ; les sections
+  ci-dessous (« Tour 1 — décisions saisies », « comparaison des cinq colonnes », « état financier au 15:19 »)
+  sont la trace du travail de préparation du tour 1 et n'ont plus qu'une valeur d'archive.
+- Dépôt : `CONTEXT.md`, `DECISIONS.md`, `TASKS.md`, `Historique/` (une note + un export par tour),
+  `Tour_0/` et `Tour_1/` (captures de décision), `Captures_plateforme/` (interface et mécanique de la demande).
+  `.gitignore` protège clés et secrets.
+- Mécanique clé vérifiée : la demande est répartie par un **coefficient** (prix, pub, fonctionnalités,
+  promotion des technologies, part de marché du tour précédent) dont la somme des effets entre équipes fait
+  zéro. Ce jeu est à somme nulle : notre part ne vient que de la performance relative.
+- Prochaine étape : préparer le **tour 2** (voir `TASKS.md`) — financer les 2 usines asiatiques, passer à
+  4 fonctionnalités, décider du calendrier Tech 2, et surveiller la surcapacité (24 usines commandées par
+  l'industrie au tour 1).
 
 
 ## Tour 1 — décisions réellement saisies (captures `Tour_1/`, 14:15)

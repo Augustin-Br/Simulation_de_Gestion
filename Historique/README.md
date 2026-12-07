@@ -9,11 +9,14 @@ Il sert à deux choses : ne pas refaire deux fois la même erreur, et lire les s
 |---|---|
 | `tour_NN_situation-initiale.xls` | export Cesim de la situation de départ (tour 0), les 8 équipes à l'identique |
 | `tour_NN_resultats.xls` | export Cesim « Résultats du tour » après la clôture du tour NN |
-| `tour_NN_notes.md` | décisions prises, chiffres clés, écart prévision/réel, leçon à retenir |
+| `tour_NN_notes.md` | décisions prises, chiffres clés, stratégies des concurrents, leçon à retenir |
 
-`NN` sur deux chiffres : `00` = situation initiale, `01` = tour 1 officiel, etc.
-Le tour d'entraînement (07/12, 12:00) est enregistré comme `tour_00` : il précède le tour 1 officiel et
-ses résultats ne comptent pas.
+`NN` sur deux chiffres : `00` = situation initiale et tour d'entraînement, `01` = tour 1 officiel, etc.
+
+| Tour | Notes | Export | Synthèse |
+|---|---|---|---|
+| 00 (entraînement) | `tour_00_notes.md` | `tour_00_situation-initiale.xls`, `tour_00_resultats.xls` | 8ᵉ/8 — 540 000 k de licences |
+| 01 | `tour_01_notes.md` | `tour_01_resultats.xls` | **1ᵉʳ/8** — TSR 77 %, cours 202 USD |
 
 ## Ce que contient l'export Cesim
 
@@ -31,8 +34,10 @@ publicité, capacité et usines achetées, licences R&D, dette et dividendes, pa
 1. **Résultat net et EBITDA** par équipe, et l'écart avec notre prévisionnel.
 2. **Parts de marché par techno et par zone** : qui gagne du terrain, sur quel marché.
 3. **Prix pratiqués** par les concurrents, zone par zone : c'est ce qui explique les parts.
-4. **Capacité** : nombre d'usines, utilisation, sous-traitance. L'industrie est en pénurie, celui qui a la
-   capacité prend les ventes.
-5. **Bilan** : gearing, trésorerie par zone, notation de crédit, dette court terme « imprévue » (signe d'une
+4. **Fonctionnalités installées** : 2 = −11 % de demande, 4 = +17 % (voir la capture
+   `Captures_plateforme/effets-sur-la-demande-tech1.png`).
+5. **Capacité** : nombre d'usines, utilisation, sous-traitance, stocks. L'industrie est en pénurie, celui qui
+   a la capacité prend les ventes — mais un stock invendu coûte 9 % de coût du capital + 10 USD/unité.
+6. **Bilan** : gearing, trésorerie par zone, notation de crédit, dette court terme « imprévue » (signe d'une
    mauvaise planification chez le concurrent).
-6. **Cours de l'action et TSR** : le classement final se joue là, pas sur le résultat net.
+7. **Cours de l'action et TSR** : le classement final se joue là, pas sur le résultat net.

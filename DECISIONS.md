@@ -56,3 +56,28 @@
   Asie/Europe. Ne pas compter sur les pertes pour réduire l'impôt du tour.
 - **La notation de crédit est un actif** : passée de BBB- à CCC, nos taux sont à 7 % / 8 % contre 4 % / 5 %
   pour les concurrents. Éviter l'emprunt court terme imprévu.
+
+## Règles validées par le tour 1 (1ᵉʳ au TSR, 77 %)
+
+- **Le volume et le cash font la valorisation.** 1ᵉʳ au TSR sans le meilleur résultat net (Rose : 417 391
+  contre 397 643) : le marché paie le CA et la trésorerie, pas la marge.
+- **La demande est un jeu à somme nulle**, répartie par un coefficient dont la somme des effets fait zéro
+  (capture `Captures_plateforme/effets-sur-la-demande-tech1.png`). Conséquences chiffrées :
+  - **prix** : au-dessus de la moyenne = −39 % de demande (Ocre à 350 USD), en dessous = +35,5 % (Marine
+    à 250) ; c'est le levier dominant ;
+  - **fonctionnalités** : 2 = −11 %, 3 = +4,6 %, 4 = +17,4 % → **passer à 4 fonctionnalités** partout où
+    la marge le permet (12 USD par unité pour +28 % de demande) ;
+  - **publicité** : ±5 % seulement, ne pas surinvestir ;
+  - **part de marché du tour précédent** : compte à partir du tour 2 → ne jamais sacrifier du volume.
+- **Sous-traiter au plafond (1 000 k par zone) avant d'acheter des usines** : 2 000 k de volume pour zéro
+  capital, contre 140 000 k par usine. Les usines viennent ensuite, pour la capacité structurelle.
+- **L'embauche massive est rentable** : 1 000 ingénieurs = 157 102 k de R&D et Tech 2 en interne, contre
+  508 116 k chez Ocre qui achète des licences et finit avec 71 611 k de découvert.
+- **Rapatrier la trésorerie des filiales** plutôt que laisser la plateforme contracter un emprunt court
+  terme : notre dette court terme est nulle et nos charges financières tombent à 8 631 k, contre 71 611 k
+  de découvert chez Ocre.
+- **Produire au plus près de la demande.** Un stock invendu coûte 9 % de coût du capital + 10 USD/unité :
+  Gris (1 565 k de stocks) finit dernier au TSR malgré un bon résultat net.
+- **Surveiller la surcapacité** : l'industrie a commandé 24 usines au tour 1 (+13 200 k de capacité) alors
+  que 5 203 k de stocks dormaient déjà. La guerre des prix arrive ; il faudra baisser les prix avant les
+  autres, pas après.
