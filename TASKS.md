@@ -14,49 +14,50 @@ Marine. Cause principale : 540 000 k de licences R&D (51 % du CA) sans le volume
 
 ## Tour 1 officiel — ce qu'il faut faire
 
+Écran de référence : `Tour_1/` (prévisionnel −160 883 k avec les décisions du tour d'entraînement).
+**Tout ce qui suit vise à le remplacer**, pas à l'ajuster.
+
 ### 1. Cadrage
 - [ ] Confirmer l'échéance dans `Planning` et le critère de notation (TSR).
-- [ ] Localiser la saisie des **prix de transfert** (page `Logistique` ou `Impôts`) — le coefficient 1,0 est
-      déjà le bon réglage fiscal.
+- [ ] Vérifier la date/heure réelle de clôture : l'écran affiche 16:40.
 
-### 2. Prix — viser le volume, pas la marge
-Le cours de l'action suit **CA + trésorerie** : le volume passe avant la marge unitaire.
-- [ ] USA : **250–280 USD** (Marine a vendu 3 469 k à 250, nous 1 742 k à 300, Rouge 870 k à 400).
-- [ ] Europe : **165–200 EUR** (Bleu 165 → 20 % de part ; Rose 170 → 21 % ; notre 220 → 4 %).
-- [ ] Asie : **1 800–1 900 RMB** (nous étions les moins chers à 1 800 et leaders avec 19 %).
-- [ ] Ne jamais laisser un prix au-dessus du marché : c'est du stock ou des ventes perdues (Rouge : 1 792 k
-      d'invendus à 400 USD).
+### 2. Le geste qui change tout : retirer les licences
+- [ ] **Annuler les 540 000 k de licences R&D.** Elles expliquent à elles seules le passage de +379 000 à
+      −160 883 k, l'emprunt d'urgence de 80 894 k et la chute des capitaux propres à 300 212 k.
+- [ ] Tech 2 en **R&D interne** (≈ 78 899 j-h, soit 2 tours à 50 000 j-h) : disponible au tour 3, quand la
+      couverture réseau atteint 50-70 %. Coût : zéro charge supplémentaire.
+- [ ] Aucune licence de fonctionnalités : 2 fonctionnalités suffisent, comme les trois meilleurs résultats.
 
-### 3. Capacité — le levier le moins cher
-- [ ] **Sous-traiter 1 000 k aux USA et 1 000 k en Asie** : 87 USD/unité aux USA (contre 78 en interne),
-      107-109 en Asie, et surtout **aucun capital engagé**. C'est ce que tous les gros vendeurs ont fait.
-- [ ] Sous-traiter en Asie évite les 27 USD de fret vers ce marché.
-- [ ] Commander **au moins une usine** (140 000 k aux USA, 160 000 k en Asie, livrée au tour suivant) : six
-      équipes en ont déjà commandé, nous sommes les seuls à zéro.
-- [ ] Utilisation interne 90–100 % : c'est le niveau des gagnants.
+### 3. Prix — viser le volume
+- [ ] USA **270 USD** (contre 300) ; Asie **1 850 RMB** (contre 1 800) ; Europe **180 EUR** (contre 220).
+- [ ] Marge nette par unité obtenue : USA 180 · Europe 149 · Asie 111 → **priorité USA > Europe > Asie**.
 
-### 4. R&D — aucune licence ce tour
-- [ ] **Zéro licence** : les trois meilleurs résultats (Bleu, Gris, Rose) n'en ont acheté aucune. Nos
-      540 000 k ont absorbé 87 % de notre marge de contribution.
-- [ ] Tech 2 en interne uniquement, et seulement si la couverture réseau le justifie (Ocre a payé 440 000 k
-      pour 352 k unités vendues).
-- [ ] Monter l'effectif R&D (Marine : 1 006 ingénieurs, Bleu : 600) plutôt qu'acheter des licences.
+### 4. Capacité — le levier le moins cher
+- [ ] **Sous-traiter 1 000 k aux USA et 1 000 k en Asie** (87 et 107 USD/unité, sans capital engagé) :
+      volume possible 6 400 k au lieu de 3 960 k.
+- [ ] Commander **1 usine aux USA** (140 000 k, livrée au tour 2), financée par de la dette long terme à 4 %.
+- [ ] Utilisation interne 95-100 %.
 
-### 5. Demande et logistique
-- [ ] La page `Demande` ne sert qu'à budgéter : nos parts saisies (13,6 / 12,6 / 10,2 %) ont donné
-      10,7 / 19 / 4 % en réel. Ne pas y passer de temps, ne pas croire que déclarer plus fait vendre plus.
-- [ ] **Priorité de livraison = marge nette par unité**, recalculée à chaque tour. Au tour d'entraînement,
-      servir l'Asie (105 USD/unité) avant l'Europe (205 USD) a coûté ~99 M.
-- [ ] Surveiller la demande insatisfaite par zone dans `Stocks` : 5 576 k d'Europe non servie dans
-      l'industrie, c'est le marché à prendre.
+### 5. Marketing
+- [ ] Publicité ~**47 000 k** au total (20 000 USA / 15 000 Asie / 12 000 Europe), soit 3 % du CA.
+      Les gros vendeurs étaient à 54 000-56 000 k, nous à 23 180 k.
 
-### 6. Finance
-- [ ] Éviter l'emprunt court terme « imprévu » (Rouge : 183 519 k, notation dégradée).
-- [ ] La dette long terme est moins chère quand la notation est bonne : la nôtre est tombée à **CCC**,
-      taux 7 % LT / 8 % CT contre 4 % / 5 % pour les autres.
-- [ ] Trésorerie > 2 000 k par zone ; la nôtre est à 2 000 k pile aux USA.
+### 6. RH
+- [ ] Recruter **+200 ingénieurs** (→ 400, soit 100 000 j-h par tour) : 800 k de recrutement, ~14 000 k de
+      salaires en plus. C'est le prix d'accès à Tech 3 sans licence.
+- [ ] Formation 600 USD/mois, départs annoncés réalistes (7 %).
 
-### 7. Clôture
+### 7. Demande et logistique
+- [ ] La page `Demande` ne sert qu'à budgéter : ne pas y passer de temps.
+- [ ] **Priorité de livraison USA > Europe > Asie**, recalculée sur la marge nette par unité.
+- [ ] Stocks : viser 95-100 % d'écoulement (9 % de coût du capital + 10 USD/unité de gestion).
+
+### 8. Finance
+- [ ] **Ne pas rembourser la dette long terme** ; l'emprunt court terme « imprévu » doit disparaître avec les
+      licences.
+- [ ] Trésorerie > 2 000 k par zone, surtout aux USA.
+
+### 9. Clôture
 - [ ] Relire `Liste des décisions` et **enregistrer la colonne Équipe** avant l'échéance.
 
 ## Routine après chaque tour

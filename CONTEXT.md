@@ -598,6 +598,70 @@ Détail complet : `Historique/tour_00_notes.md`. Résumé :
    consolidation. Notre perte est concentrée aux USA (35 %) où elle ne crée aucun bouclier fiscal immédiat,
    pendant que l'Asie (15 %) et l'Europe (31 %) payaient 47 681 k d'impôt.
 
+## Tour 1 — prévisionnel en cours et prospective (captures `Tour_1/`)
+
+Écran du 07/12 (échéance 16:40), décisions saisies à 12:40 : **ce sont les mêmes que celles du tour
+d'entraînement** (mêmes licences, même capacité à 90 %, mêmes prix).
+
+| Poste | Tour 1 (prévision) | Situation initiale |
+|---|---|---|
+| Chiffre d'affaires | 1 087 845 (+17,1 %) | 929 339 |
+| Production variable | 307 355 | 448 167 |
+| R&D | **556 610** (dont 540 000 de licences) | 16 610 |
+| Transport et tarifs | 39 501 | 31 900 |
+| Publicité | 23 180 | 29 180 |
+| **EBITDA** | **27 010** (−90,1 %) | 273 326 |
+| **EBIT** | **−95 390** | 129 326 |
+| **Résultat net** | **−160 883** | 60 096 |
+| Capitaux propres | 300 212 (−34,9 %) | 461 096 |
+| Dette court terme imprévue | **80 894** | 1 870 |
+| Trésorerie | 170 597 | 141 132 |
+
+Point d'alerte : l'emprunt court terme « imprévu » de 80 894 k apparaît parce que la trésorerie de la zone
+USA passe sous le minimum — conséquence directe des 540 000 k de licences passées en charges aux USA.
+Et le prévisionnel est optimiste : au tour d'entraînement, les mêmes décisions ont donné **−231 031 k**.
+
+### Prospective du marché (tours 1 à 7)
+
+Le marché total passe d'environ **44 800 k unités** au tour 1 à **~116 700 k** au tour 7 (USA +17,5 %,
+Asie +27,5 %, Europe +8 % par tour en scénario médian), pour une capacité industrielle de **35 200 k**
+aujourd'hui. **La pénurie est structurelle et va s'aggraver** : la capacité est le facteur limitant de tout
+le jeu.
+
+| Tour | USA | Asie | Europe | Total | Techno en couverture montante |
+|---|---|---|---|---|---|
+| 1 | 16 958 | 10 261 | 17 617 | 44 836 | Tech 1 seule (100 %) |
+| 2 | 19 925 | 13 083 | 19 026 | 52 035 | Tech 2 démarre (15-35 %) |
+| 3 | 23 412 | 16 681 | 20 548 | 60 641 | **Tech 2 exploitable (50-70 %)** |
+| 4 | 27 509 | 21 268 | 22 192 | 70 970 | Tech 2 domine, Tech 3 pointe |
+| 5 | 32 323 | 27 117 | 23 968 | 83 408 | **Tech 3 (30-50 %)**, Tech 1 décline |
+| 6 | 37 980 | 34 574 | 25 885 | 98 439 | Tech 3 comptée, Tech 4 pointe |
+| 7 | 44 626 | 44 082 | 27 956 | 116 664 | Tech 4 en fin de jeu |
+
+- **Cycle de vie d'une techno : 3 à 4 tours.** Tech 1 est en fin de vie à partir du tour 4, Tech 2 au tour 6.
+  Il faut lancer la suivante *avant* que la précédente ne s'essouffle.
+- **Une techno nouvelle se vend très cher** : Ocre a vendu de la Tech 2 à **700 USD** contre 250-350 USD pour
+  la Tech 1. C'est là que se trouve la marge des tours 4 à 7.
+- **Tech 3 et Tech 4 sont hors de portée en interne** avec 200 ingénieurs (525 642 et 1 901 482 j-h pour
+  50 000 j-h par tour). Il faudra soit une licence, soit une embauche massive (Marine est déjà à
+  1 006 ingénieurs, soit 250 000 j-h par tour).
+- **L'Asie devient le premier marché** (10 261 → 44 082 k) et la croissance y est de 25-30 %. Le tarif
+  USA→Asie est passé de 7 à 12 USD et peut encore monter : produire en Asie se justifie de plus en plus.
+- **L'euro baisse** (1,4400 → 1,3968) : l'Europe rapporte moins en dollars à chaque tour.
+- **Alerte Tech 2 (Tecno Analytics)** : risque de rejet sur Tech 2 en Europe et en Asie. À vérifier dans les
+  conditions des tours 2-3 ; si elle persiste, la Tech 2 se vendra surtout aux USA.
+
+### Feuille de route recommandée
+
+| Tour | Priorité | Décisions clés |
+|---|---|---|
+| 1 | Reconstruire le cash | **0 licence**, prix 270 USD / 1 850 RMB / 180 EUR, **sous-traitance 1 000 k USA + 1 000 k Asie**, 1 usine USA, pub ~47 000 k, Tech 2 en R&D interne, priorité USA > Europe > Asie |
+| 2 | Capacité | 2ᵉ usine (USA ou Asie), Tech 2 prête, montée en effectif R&D |
+| 3 | Lancer Tech 2 | Prix premium 600-700 USD, l'Asie devient prioritaire, usine en Asie pour éviter le tarif |
+| 4 | Tech 2 en volume | Arbitrage Tech 1 / Tech 2, préparation de Tech 3 (licence ou 1 000 ingénieurs) |
+| 5-6 | Tech 3 | Licence Tech 3 quand la couverture dépasse 40 %, prix premium, Tech 1 abandonnée |
+| 7 | Récolte | Volume et cours de l'action : c'est le TSR final qui compte |
+
 ## Situation initiale chiffrée (export Cesim `tour_00_situation-initiale.xls`)
 
 Les 8 équipes démarrent strictement à l'identique. Détail complet dans `Historique/tour_00_notes.md`.
