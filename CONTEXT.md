@@ -698,3 +698,30 @@ Les 8 équipes démarrent strictement à l'identique. Détail complet dans `Hist
 - Prochaine étape : arrêter les prix du tour 1 face aux 7 concurrents, la répartition des rôles dans
   `TASKS.md`, et localiser la saisie des prix de transfert.
 
+
+## Tour 1 — décisions réellement saisies (captures `Tour_1/`, 14:15)
+
+| Page | Décision saisie |
+|---|---|
+| Demande | croissance USA 20 / Asie 30 / Europe 5 % ; parts USA 15,0 · Asie 12,6 · Europe 10,2 % ; **Tech 2 en Asie 3,0 %** |
+| Production | capacité USA ligne 1 à **90 %** (3 960 k) ; **sous-traitance 1 000 k USA Tech 1, 800 k Asie Tech 1, 200 k Asie Tech 2** → volume 5 960 k |
+| Investissements | **aucune usine achetée** ; estimation de la demande tours 2-3 laissée à 0 |
+| RH | **900 ingénieurs** (+714 recrutements), salaire 4 565 USD, formation 600 → **225 000 j-h** |
+| R&D | j-h : Tech 1 50 000 · Tech 2 125 000 · **Tech 4 50 000** ; licences **540 000 k** (Tech 1 : 5 fonctionnalités 275 000 + Tech 2 : tech+1 fonctionnalité 265 000) |
+| Marketing | USA 270 USD / 5 580 pub / 2 fonct. · Asie 1 850 RMB / 10 000 / 2 · **Asie Tech 2 3 000 RMB / 0 pub / 1 fonct.** · Europe 180 EUR / 7 600 / 2 |
+| Logistique | priorité depuis les USA : **USA > Asie > Europe** ; depuis l'Asie : Asie > Europe > USA |
+| Finance | aucune opération décidée → **emprunt court terme imprévu de 182 927 k**, trésorerie USA ramenée à 2 000 k |
+
+**Chiffrage reconstitué** : CA 1 515 796 ; marge de contribution 883 171 ; R&D 626 067 ; EBITDA **+170 436** ;
+EBIT +48 036 ; impôt ~99 000 (Asie 15 % + Europe 31 %, la perte USA n'est pas consolidée) ; **résultat net
+≈ −91 000 k**. Le prévisionnel officiel était de −160 883 k avant l'embauche.
+
+**Contre-proposition chiffrée** (mêmes décisions, **sans les 540 000 k de licences**, Tech 2 développée en
+interne avec les 225 000 j-h, sous-traitance Asie portée à 1 000 k en Tech 1) : CA ≈ 1 487 000 ;
+EBITDA **≈ +690 000** ; résultat net **≈ +431 000** ; aucune dette d'urgence. **Écart : +522 000 k.**
+
+Trois erreurs à corriger avant l'échéance :
+1. **Licence Tech 1 (275 000 k)** alors que 2 fonctionnalités sur 7 sont installées : perte sèche.
+2. **Licence Tech 2 (265 000 k)** pour 41 M de marge ce tour, alors que 900 ingénieurs permettent de la
+   développer en interne en 1 à 2 tours.
+3. **50 000 j-h sur Tech 4** (1 680 716 j-h nécessaires, soit 3 % de progression) : à basculer sur Tech 2/3.
