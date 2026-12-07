@@ -241,6 +241,9 @@ favorable en Asie (exemple du guide, à 10 000 unités : ≈ 49,5 USD aux USA co
 La sous-traitance **fait perdre cet effet** et exige d'immobiliser une ligne interne dédiée au produit
 sous-traité ; ses volumes sont plafonnés par tour, avec des plafonds plus élevés pour les équipes qui y
 recourent régulièrement.
+Note de visio : les effets d'expérience **se transmettent entre les zones** de production (les ingénieurs
+y sont envoyés). Cohérent avec un cumul mondial par technologie : l'écart USA/Asie joue sur le niveau et
+la pente du coût, pas sur l'existence de l'effet.
 
 **5. R&D : vitesse contre coût.**
 - Interne : disponible **au tour suivant**, projet cumulable sur plusieurs tours, et **moins cher en
@@ -280,26 +283,24 @@ pour l'Asie.
 - Les frais R&D sont répartis entre zones **au prorata du nombre d'usines** (ex. 10 USA + 2 Asie → 10/12
   et 2/12).
 
-### Modules optionnels : à vérifier avant de bâtir la stratégie
+### Modules : ce qui est actif dans notre session
 
-Dans le cas Mobilé par défaut, les modules **stocks, RH, ESG/RSE sont désactivés** ; l'instructeur doit
-les activer au démarrage. Or notre description de cas parle de 200 ingénieurs, de R&D interne et de
-fournisseurs RSE → ils sont probablement activés chez nous. **À contrôler dans l'interface** (pages `RH`,
-`Achats`, `ESG` visibles ou non) avant le premier tour officiel, car cela change la nature des décisions :
+Le cas Mobilé par défaut désactive stocks, RH, ESG/RSE ; l'instructeur doit les activer. **Constaté sur
+notre session** (fichiers `tutoriel.md`, `Note_visio.md`, `Captures_plateforme/`) :
 
-- **RH activé** : trois décisions par tour (effectif, salaire mensuel, budget formation mensuel) ; la R&D
-  interne se raisonne alors en **jours-homme** et non en budget ; la rotation dépend du salaire, de la
-  formation, de la performance de l'entreprise et du taux d'occupation ; la productivité dépend de
-  l'attractivité salariale, de la **formation cumulée** et d'un **faible turnover**. Il faut synchroniser
-  projet R&D et effectif disponible.
-- **RSE/Achats activé** : **5 fournisseurs de composants**, notés en étoiles (éthique, durabilité) avec des
-  prix différents ; changer de fournisseur coûte un montant fixe ; des **études indépendantes** permettent
-  d'anticiper l'évolution des notes et des prix. L'image ainsi construite soutient la demande.
-- **ESG complet** : part d'énergie renouvelable, recyclabilité, amélioration des process (réduit CO2,
-  énergie, eau mais peut augmenter les coûts ou réduire la capacité), priorités de formation, politiques
-  de travail, service client/garantie/protection des données (sanctions en % du CA si non-conformité),
-  certifications dont le niveau accessible dépend de la performance ESG réelle. Le ciblage marketing
-  « développement durable » remplace alors « visibilité » et amplifie ces effets.
+- **RH activé** (étape 6 du tutoriel de la session : « gérer la capacité de votre département R&D ») →
+  la R&D interne se pilote en effectif ainsi qu'en budget ; il faut synchroniser projets et jours-homme.
+- **Trois décisions RH par tour** : effectif, salaire mensuel, budget formation mensuel. Rotation ←
+  salaire, formation, performance de l'entreprise, taux d'occupation ; productivité ← attractivité
+  salariale, formation cumulée, faible turnover.
+- **Achats/RSE** : 5 fournisseurs de composants notés étoiles (éthique, durabilité) à prix différents ;
+  changer de fournisseur a un coût fixe ; des études indépendantes permettent d'anticiper les évolutions.
+  À confirmer selon que la page `Achats` est visible ou non.
+- **ESG complet** (si présent) : énergie renouvelable, recyclabilité, amélioration des process (moins de
+  CO2/énergie/eau mais coûts ou capacité en hausse), priorités de formation, politiques de travail,
+  service client/garantie/protection des données (sanctions en % du CA), certifications conditionnées à la
+  performance ESG réelle. Le ciblage marketing « développement durable » remplace alors « visibilité ».
+
 
 ### Lire les résultats comme un diagnostic
 
@@ -345,11 +346,49 @@ capacité de production → image ESG → priorités de livraison.
 - Laisser les priorités de livraison vides et perdre les ventes des zones servies en dernier.
 - Ne pas toucher aux prix de transfert alors que des pertes sont reportables.
 
+## Paramètres et données de notre session
+
+Sources : `Note_visio.md` (notes de la visio d'équipe), `Conditions_de_Marche.md`, `tutoriel.md`,
+`Captures_plateforme/`. Ce sont des notes opérationnelles : à confirmer dans l'interface si un doute subsiste.
+
+- **7 tours officiels** (et non 5 à 12 : c'est le paramétrage de l'instructeur).
+- Un **tour d'essai** a été joué à midi le 07/12 pour observer la réaction du marché ; ses résultats ne
+  comptent pas et la situation est remise à zéro avant le tour 1.
+- Situation de départ : **usines uniquement aux USA** ; la production asiatique est à créer.
+- **Cases bleues = estimations, jamais utilisées dans le calcul** (« le bleu c'est du fantasme ») : ne pas
+  y mettre de décisions en croyant agir, et ne pas confondre avec les cases blanches.
+- Effets d'expérience **transmis entre zones** (cf. mécanique n°4).
+- Note de visio à vérifier : « ne pas investir dans plus de 3–4 usines par tour, au moins jusqu'au tour 4 »,
+  la demande étant forte au début. Le plafond structurel est de 2 lignes par zone (4 au total), avec
+  **deux tours de délai** entre décision et mise en service — l'important est de ne pas surdimensionner
+  avant d'avoir une idée fiable de la demande.
+
+### Conditions de marché du tour en cours
+
+- **Croissance de la demande annoncée** : Asie **25–30 %**, Europe **6–10 %**, USA **15–20 %** — nettement
+  au-dessus des prévisions « moyennes » de la description du cas. Les consommateurs attendent une baisse
+  des prix après la fin de l'entente.
+- **Tarifs douaniers USA → Asie : 12 USD/unité contre 7 USD l'an dernier** (+5 USD). Coûts de production
+  inchangés. Conséquence directe : exporter depuis les USA vers l'Asie coûte 5 USD de plus par unité →
+  renforce l'intérêt d'une capacité de production locale en Asie, à mettre en regard du coût et du délai
+  de construction et de la courbe d'apprentissage.
+- **Fiscalité Europe : impôt sur les sociétés harmonisé à 31 %** dans toute l'UE ; crainte d'une hausse
+  supplémentaire et d'une **baisse de l'euro** annoncée.
+- **Alerte produit sur la Technologie 2** : une étude de Tecno Analytics sur 100 utilisateurs européens et
+  100 asiatiques conclut que la Tech 2 « rend les gens dingues » ; deux semaines après l'expérience,
+  presque tous présentaient des symptômes de rejet (nausées, dépression, insomnie, perte d'appétit et de
+  poids, migraines). À traiter comme un **risque de réputation/demande sur la Tech 2 en Europe et en Asie**
+  au moment d'arbitrer licences, fonctionnalités et calendrier de lancement — et vérifier dans les
+  `Conditions de marché` du tour suivant si l'événement est temporaire ou persistant.
+
 ## État actuel
 
-- Dépôt partagé initialisé (`main`, dernier commit local `366340d init`), contenu dupliqué en EN/FR dans `*.pdf`.
+- Dépôt partagé initialisé (`main`), travail en cours à plusieurs : `CONTEXT.md`, `Conditions_de_Marche.md`,
+  `tutoriel.md`, `Note_visio.md` et `Captures_plateforme/` (23 captures de l'interface, non encore dépouillées).
+  `.gitignore` protège déjà clés et secrets.
 - Contexte documenté à partir des PDF (07/12/2026) puis enrichi avec le fonctionnement officiel de la
-  plateforme Cesim Global Challenge (guide FR, présentation GC, principes de valorisation).
-- Prochaine étape : ouvrir la session réelle, relever les paramètres (nombre de tours, modules activés,
-  critère de notation, calendrier) et écrire le plan d'action initial dans `TASKS.md`.
+  plateforme Cesim Global Challenge (guide FR, présentation GC, principes de valorisation) et avec les
+  paramètres réels de la session (7 tours, RH activé, conditions de marché du tour).
+- Prochaine étape : dépouiller `Captures_plateforme/` pour figer l'état initial chiffré (capacité, prix,
+  parts, cours de l'action, fournisseurs), puis écrire le plan d'action et la répartition des rôles dans `TASKS.md`.
 
