@@ -844,3 +844,42 @@ Point de vigilance : la zone Europe ne démarre qu'avec 29 545 k de trésorerie.
 la ferait passer sous le minimum de 2 000 k et déclencherait un **emprunt court terme imprévu à 8 %** en
 Europe — ce qui annule le gain du remboursement de 50 000 k. À ramener autour de 140 000-150 000 k et à
 vérifier sur le graphique « Gestion de la trésorerie internationale ».
+
+## Tour 2 — comparaison des cinq colonnes (`Tour_2/Tour2_v1.png`, 08/12)
+
+Échéance 08/12 11:30. **Tech 2 est disponible** : le développement interne du tour 1 (237 000 j-h) a abouti,
+Adam et Augustin la produisent et la vendent. Le **plafond de sous-traitance est passé à ~1 129 k par zone**.
+
+| Décision | Vert (report) | Adam | Augustin | Oscar | Matthieu |
+|---|---|---|---|---|---|
+| **Résultat prévu, k USD** | 567 361 | 180 255 | **937 630** | 567 361 | 524 421 |
+| Évolution des ventes | +19 % | +48 % | **+88 %** | +19 % | +26 % |
+| Ingénieurs | 1 000 | **3 635** | 1 858 | 1 000 | 1 800 |
+| Salaire mensuel | 4 730 | **10 000** | 4 800 | 4 730 | 4 730 |
+| J-h Tech 2 / Tech 4 | 0 / 0 | 326 750 / **565 000** | 163 700 / 0 | 0 / 0 | 83 000 / **367 000** |
+| Usines achetées USA / Asie | 0 / 0 | **1 / 3** | **0 / 4** | 0 / 0 | 0 / 1 |
+| Capacité USA (T1 / T2) | 100 / 0 | 70 / 30 | 60 / 40 | 100 / 0 | 90 / 0 |
+| Capacité Asie (T1 / T2) | 0 / 0 | 60 / 40 | 70 / 30 | 0 / 0 | 90 / 0 |
+| Sous-traitance USA (T1 / T2) | 1 000 / 0 | 1 000 / 0 | 629 / 500 | 1 000 / 0 | **1 129 / 0** |
+| Prix USA T1 / T2 | 299 / — | 270 / 450 | **265 / 580** | 299 / — | 275 / — |
+| Prix Asie T1 / T2 | 1 800 / — | 1 935 / **6 321** | 1 846 / 3 500 | 1 800 / — | 1 850 / — |
+| Prix Europe T1 / T2 | 209 / — | 170 / 450 | 200 / 400 | 209 / — | 195 / — |
+| Fonctionnalités (partout) | 3 | 3 | 3 | 3 | 3 |
+| Dette long terme | 0 | 0 | 0 | 0 | **0** |
+| Transferts (Asie / Europe) | +200 k / −200 k | 0 / −200 k | +200 k / −100 k | +200 k / −200 k | +150 k / 0 |
+
+### Ce qu'il faut retenir
+
+1. **Tech 2 est le levier du tour, pas Tech 4.** Augustin gagne avec Tech 2 à 580 USD aux USA (10 % de part),
+   400 EUR en Europe et 3 500 RMB en Asie, plus 6 usines asiatiques et 2 258 k sous-traités. Son prévisionnel
+   est de **937 630 k**, soit 1,65 fois la meilleure alternative.
+2. **Le pari Tech 4 coûte cher maintenant.** Matthieu (1 800 ingénieurs, 367 000 j-h sur Tech 4) tombe à
+   524 421 k, **sous le statu quo** (567 361 k). Adam, avec 3 635 ingénieurs à 10 000 USD (436 000 k par tour
+   de salaires) et 565 000 j-h sur Tech 4, s'effondre à **180 255 k**.
+3. **Personne n'installe 4 fonctionnalités** : tout le monde reste à 3. Passer à 4 vaut **+12,8 % de demande**
+   pour 6 USD par unité — c'est la demande gratuite que personne ne prend.
+4. **Personne ne s'endette.** Augustin engage pourtant 960 000 k de capex (2 + 4 usines asiatiques) avec zéro
+   dette : il paiera en trésorerie et se privera de marge de manœuvre.
+5. **Les erreurs à ne pas copier** : 3 635 ingénieurs à 10 000 USD (Adam), Tech 2 à 6 321 RMB en Asie
+   (Adam), priorité de livraison depuis l'Asie vers les USA (27 USD de fret) et 300 800 j-h laissés inutilisés
+   (Augustin).
