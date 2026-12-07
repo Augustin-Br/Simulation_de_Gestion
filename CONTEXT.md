@@ -458,14 +458,81 @@ Sources : `Note_visio.md` (notes de la visio d'équipe), `Conditions_de_Marche.m
   au moment d'arbitrer licences, fonctionnalités et calendrier de lancement — et vérifier dans les
   `Conditions de marché` du tour suivant si l'événement est temporaire ou persistant.
 
+## Tour d'entraînement 1 (07/12/2026, échéance 12:00) — décisions et verdict
+
+Source : `Tour_0/` (11 captures du 07/12 entre 11:30:34 et 11:31:57, onglet `Liste des décisions`).
+Il s'agit du **prévisionnel** calculé à partir des décisions saisies, pas encore des résultats réels :
+les 7 autres équipes n'ont pas encore réagi et tout est remis à zéro avant le tour 1.
+
+Univers : 1, session ESIEE LW Dec2026, instructeur Sophie Gervais de Lafond. Équipe **Vert**, 4 membres
+(Matthieu BRON, Adam BRAVANT, Augustin BRENNER, Oscar BROCHARD).
+
+### Les cinq colonnes de décisions et leur prévisionnel
+
+| Décision | Vert (équipe) | Adam | Augustin | Oscar | Matthieu |
+|---|---|---|---|---|---|
+| Croissance USA / Asie / Eur, % | 0 / 0 / 0 | 30 / 30 / 30 | 18 / 27 / 8 | 0 / 0 / 0 | 25 / 25 / 25 |
+| Parts USA / Asie / Eur (Tech 1), % | 0 / 0 / 0 | 30 / 30 / 30 | 13,6 / 12,6 / 10,2 | 0 / 0 / 0 | 30 / 30 / 40 |
+| Capacité USA ligne 1, % | 81 | 95 | 90 | 81 | 95 |
+| Sous-traitance / usine / dette | 0 | 0 | dette +200 000 | 0 | 0 |
+| Départs volontaires / formation USD | 0 / 300 | 8 / 300 | 7 / 600 | 0 / 300 | 4 / 300 |
+| J-h Tech 1 / Tech 2 | 0 / 0 | 0 / 50 000 | 25 000 / 25 000 | 0 / 0 | 25 000 / 25 000 |
+| Licence Tech 1 | aucune | 5 fonctionnalités | 3 fonctionnalités | aucune | 1 fonctionnalité |
+| Licence Tech 2 | aucune | aucune | tech + 1 fonctionnalité | aucune | **tech + 2 fonctionnalités** |
+| Prix USA / pub / fonct. | 280 / 5 580 / 2 | 280 / 5 580 / 7 | 300 / 5 580 / 2 | 280 / 5 580 / 2 | **200 / 12 000 / 3** |
+| Prix Asie / pub / fonct. | 2 000 / 16 000 / 2 | 2 000 / 16 000 / 2 | 2 000 / 20 000 / 2 | 0 / 0 / 1 | **1 600 / 0 / 3** |
+| Prix Eur / pub / fonct. | 150 / 7 600 / 2 | 150 / 7 600 / 2 | 150 / 7 600 / 2 | 150 / 7 600 / 2 | **200 / 9 000 / 2** |
+| Priorité de livraison (USA) | USA, Asie, Eur | USA, Asie, Eur | USA, Asie, Eur | USA, Eur, Asie | USA, Eur, Asie |
+| **Résultat prévu, k USD** | **−319 857** | **+58 574** | **−55 848** | **−303 191** | **−230 588** |
+| **Évolution des ventes, %** | **−100** | **+26** | **+17** | **−100** | **−10** |
+
+### Compte de résultat prévisionnel (colonne Matthieu, en k USD)
+
+CA **836 000** (−10,0 % vs 929 339) ; production variable 328 628 ; fonctionnalités 75 240 ; transport et
+**tarifs 0** ; R&D **400 866** (+2 313 %, soit 48 % du CA) ; publicité 21 000 ; administration 86 668 ;
+total 912 402 ; **EBITDA −76 402** ; amortissements 122 400 ; **EBIT −198 802** ; charges financières 31 785 ;
+**RN −230 588**. Production **4 180 k** (95 % de 4 400), coût unitaire **77,4 USD**, pertes 1,72 %.
+Trésorerie **109 587 → 15 141 k USD**, aucune dette levée, aucun dividende.
+
+Demande déclarée 16 586 k pour 4 180 k produits → **12 406 k non servis** (1 232 USA, 3 018 Asie, 8 156 Eur).
+Aucune unité exportée : la demande USA déclarée (5 412 k) absorbe toute la production.
+
+### Diagnostic
+
+- **La baisse de prix USA (280 → 200) ne rapporte rien** : la capacité est saturée, tout est vendu quel
+  que soit le prix. Au prix par défaut, le CA aurait été de 4 180 × 280 = **1 170 400 k (+26 %)** au lieu de
+  836 000 : **334 M USD de CA offerts**, soit exactement l'écart avec le prévisionnel d'Adam (+26 %).
+- **R&D = 401 M, dont licence Tech 2 « tech + 2 fonctionnalités » à 330 000 k** : techno sans couverture
+  réseau avant le tour 2-3 et sans modèle attribué (« Aucune technologie attribuée »). Adam paie une somme
+  comparable pour 5 fonctionnalités Tech 1 immédiatement vendables et sort **+58 574 k**.
+- **Aucun levier d'offre** (sous-traitance 0, usine 0, dette 0) alors que 75 % de la demande déclarée est
+  non servie. La sous-traitance USA (118,5 USD) sur un prix de 280 laisse 161 USD de marge : 1 000 k de
+  plus = +161 M. Une usine à 140 000 k rapporte 550 k × ~200 USD ≈ 110 M/tour.
+- **Pub Asie = 0** sur le marché qui croît le plus vite, tout en payant 3 fonctionnalités pour l'Asie.
+  **Pub Europe 9 000 k pour 0 unité livrée** → −9 000 de marge de contribution.
+- **3 fonctionnalités aux USA sur un marché saturé** : 75 240 k de coût (= 3 × 4 180 k × 6 USD), volume gagné nul.
+- **Cohérence prix / priorité** : à 200 EUR l'Europe offre 190 USD de marge nette par unité (279 − 77 − 12),
+  d'où la priorité Europe avant Asie — logique, mais inopérante puisque rien n'est exporté.
+- **Graphes** : couverture réseau Tech 1 = 100 % partout, Tech 2 ~15 % au tour 1 et ~80 % au tour 8, Tech 3
+  sous 20 % jusqu'au tour 5-6, Tech 4 en fin de jeu. Croissance saisie à 25 % partout alors que les
+  conditions donnent USA 15-20 / Asie 25-30 / Europe 6-10 (Augustin a saisi 18 / 27 / 8).
+- **RH** : 50 000 j-h alloués (vs 25 000) mais départs annoncés à 4 % (marché 7 %) et formation laissée à
+  300 USD (contre 600 au tour précédent) : rétention promise, non financée.
+- **Piège n°1** : la colonne **Équipe (Vert) est restée aux valeurs par défaut** (« Aucune modification »
+  à 11:30). Clôturée ainsi, l'équipe est calculée à 0 % de part de marché : −319 857 k et −100 % de ventes.
+- **Écart à vérifier** : EBITDA −76 402 k au compte de résultat contre −47 402 k dans le tableau de
+  trésorerie (29 000 k d'écart) — un des deux écrans n'était pas rafraîchi.
+
 ## État actuel
 
 - Dépôt partagé initialisé (`main`), travail en cours à plusieurs : `CONTEXT.md`, `Conditions_de_Marche.md`,
-  `tutoriel.md`, `Note_visio.md` et `Captures_plateforme/` (23 captures d'interface, dépouillées et
-  intégrées ci-dessus : menus réels, paramètres, état initial chiffré). `.gitignore` protège déjà clés et secrets.
+  `tutoriel.md`, `Note_visio.md`, `Captures_plateforme/` (23 captures de l'interface) et `Tour_0/`
+  (11 captures de la `Liste des décisions` du tour d'entraînement). `.gitignore` protège clés et secrets.
 - Contexte documenté à partir des PDF (07/12/2026) puis enrichi avec le fonctionnement officiel de la
-  plateforme Cesim Global Challenge (guide FR, présentation GC, principes de valorisation), les paramètres
-  réels de la session (7 tours, stocks et RH activés, conditions de marché) et le relevé de l'interface.
-- Prochaine étape : localiser la saisie des prix de transfert, fixer la stratégie tour 1 (technos,
-  capacité, prix, publicité) et la répartition des rôles dans `TASKS.md`.
+  plateforme Cesim Global Challenge, les paramètres réels de la session (7 tours, stocks et RH activés,
+  conditions de marché) et le relevé de l'interface.
+- Tour d'entraînement analysé : le risque a été pris du mauvais côté (demande au lieu de l'offre), verdict
+  chiffré ci-dessus. Les décisions individuelles existent, la colonne Équipe non.
+- Prochaine étape : localiser la saisie des prix de transfert, arrêter la stratégie du tour 1 (prix tenus,
+  capacité, R&D interne, publicité) et la répartition des rôles dans `TASKS.md`.
 
