@@ -460,14 +460,36 @@ Sources : `Note_visio.md` (notes de la visio d'équipe), `Conditions_de_Marche.m
 
 ## Tour d'entraînement 1 (07/12/2026, échéance 12:00) — décisions et verdict
 
-Source : `Tour_0/` (11 captures du 07/12 entre 11:30:34 et 11:31:57, onglet `Liste des décisions`).
+Sources : `Tour_0/` — 11 captures du 07/12 entre 11:30:34 et 11:31:57 (brouillons individuels) et
+`Tour_0/tour_0_Augustin.png` (colonne `Vert`, décision d'équipe enregistrée). Détail complet et chiffres
+initiaux : `Historique/tour_00_notes.md` et `Historique/tour_00_situation-initiale.xls`.
 Il s'agit du **prévisionnel** calculé à partir des décisions saisies, pas encore des résultats réels :
 les 7 autres équipes n'ont pas encore réagi et tout est remis à zéro avant le tour 1.
 
 Univers : 1, session ESIEE LW Dec2026, instructeur Sophie Gervais de Lafond. Équipe **Vert**, 4 membres
-(Matthieu BRON, Adam BRAVANT, Augustin BRENNER, Oscar BROCHARD).
+(Matthieu BRON, Adam BRAVANT, Augustin BRENNER, Oscar BROCHARD) face à 7 équipes concurrentes :
+Rouge, Bleu, Orange, Gris, Ocre, Rose, Marine.
 
-### Les cinq colonnes de décisions et leur prévisionnel
+### Décision d'équipe retenue (colonne `Vert`, base : colonne d'Augustin)
+
+| Poste | Décision |
+|---|---|
+| Croissance USA / Asie / Europe | 18 % / 27 % / 8 % |
+| Parts USA / Asie / Europe (Tech 1) | 13,6 % / 12,6 % / 10,2 % |
+| Capacité | 90 % de la ligne USA 1 ; sous-traitance 0 ; aucune usine |
+| RH | 200 ingénieurs, 7 % de départs, formation 600 USD/mois |
+| Jours-homme | 50 000 : 24 394 Tech 1, 25 606 Tech 2 |
+| Licences | **Tech 1 : 5 fonctionnalités** ; **Tech 2 : nouvelle tech + 1 fonctionnalité** |
+| Prix USA / Asie / Europe | **300 USD** / **1 800 RMB** / **220 EUR** |
+| Publicité USA / Asie / Europe | 5 580 / 10 000 / 7 600 k USD |
+| Fonctionnalités | 2 partout |
+| Priorités de livraison (depuis les USA) | USA > Asie > Europe |
+| Finance | dette long terme **+200 000 k**, pas de dividende |
+
+**Prévisionnel retenu : −163 392 k USD, évolution des ventes +17 %.** Les prix relevés (300 USD, 220 EUR)
+valident le pari sur la pénurie ; les deux licences sont la charge qui fait basculer le résultat dans le rouge.
+
+### Les cinq colonnes de brouillons individuels et leur prévisionnel
 
 | Décision | Vert (équipe) | Adam | Augustin | Oscar | Matthieu |
 |---|---|---|---|---|---|
@@ -518,16 +540,37 @@ Aucune unité exportée : la demande USA déclarée (5 412 k) absorbe toute la p
   conditions donnent USA 15-20 / Asie 25-30 / Europe 6-10 (Augustin a saisi 18 / 27 / 8).
 - **RH** : 50 000 j-h alloués (vs 25 000) mais départs annoncés à 4 % (marché 7 %) et formation laissée à
   300 USD (contre 600 au tour précédent) : rétention promise, non financée.
-- **Piège n°1** : la colonne **Équipe (Vert) est restée aux valeurs par défaut** (« Aucune modification »
-  à 11:30). Clôturée ainsi, l'équipe est calculée à 0 % de part de marché : −319 857 k et −100 % de ventes.
+- **Piège n°1** : à 11:30 la colonne **Équipe (Vert)** était encore aux valeurs par défaut (« Aucune
+  modification ») ; clôturée ainsi, l'équipe aurait été calculée à 0 % de part de marché (−319 857 k,
+  −100 % de ventes). Elle a ensuite été renseignée depuis la colonne d'Augustin : **−163 392 k**.
 - **Écart à vérifier** : EBITDA −76 402 k au compte de résultat contre −47 402 k dans le tableau de
   trésorerie (29 000 k d'écart) — un des deux écrans n'était pas rafraîchi.
+
+## Situation initiale chiffrée (export Cesim `tour_00_situation-initiale.xls`)
+
+Les 8 équipes démarrent strictement à l'identique. Détail complet dans `Historique/tour_00_notes.md`.
+
+- Compte de résultat : CA **929 339** ; EBITDA **273 326** (29,4 %) ; EBIT 129 326 ; **RN 60 096** (6,5 %).
+- Bilan : immobilisations 816 000 ; trésorerie 141 132 ; total actif 992 912 ; capitaux propres 461 096 ;
+  dette long terme 509 789 ; **gearing 80,4 %** ; **notation BBB-** ; **ROCE 11,0 %** pour un coût du
+  capital de 9,0 % ; **PER 57** ; BNPA 2,00 USD ; cours 114,29 USD ; capitalisation 3 428 601 k.
+- Production : 3 564 k en interne + 60 k sous-traités ; utilisation 81 % ; **coût de production interne
+  123,87 USD/unité** ; pertes 2,27 % ; **1 225 k de demande non servie en Europe**.
+- Marge de contribution par zone : **USA 141 USD/unité**, Asie 73, Europe 59 — le marché domestique rapporte
+  deux fois plus que l'Asie et 2,4 fois plus que l'Europe.
+- **Prix de transfert déjà actifs** : CA USA « généré par les prix de transferts » 287 277 k ; imports Asie
+  124 408 k et Europe 100 664 k, soit 123,67 USD/unité — coefficient appliqué ≈ **1,0**.
+- Création de valeur : fournisseurs 403 357 (63 %) · personnel 104 908 · actionnaires 60 096 · créanciers
+  40 288 · État 28 942.
+- Attention : le coût unitaire du bilan initial (123,87 USD) **n'est pas comparable** à celui d'un tour simulé
+  (77,4 USD à 95 % d'utilisation). La situation de départ est une photo comptable, pas un résultat du modèle.
 
 ## État actuel
 
 - Dépôt partagé initialisé (`main`), travail en cours à plusieurs : `CONTEXT.md`, `Conditions_de_Marche.md`,
-  `tutoriel.md`, `Note_visio.md`, `Captures_plateforme/` (23 captures de l'interface) et `Tour_0/`
-  (11 captures de la `Liste des décisions` du tour d'entraînement). `.gitignore` protège clés et secrets.
+  `tutoriel.md`, `Note_visio.md`, `Captures_plateforme/` (23 captures de l'interface), `Tour_0/`
+  (12 captures du tour d'entraînement) et `Historique/` (export Cesim de la situation initiale, notes par
+  tour, convention de nommage). `.gitignore` protège clés et secrets.
 - Contexte documenté à partir des PDF (07/12/2026) puis enrichi avec le fonctionnement officiel de la
   plateforme Cesim Global Challenge, les paramètres réels de la session (7 tours, stocks et RH activés,
   conditions de marché) et le relevé de l'interface.

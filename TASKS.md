@@ -2,17 +2,28 @@
 
 ## Tour d'entraînement 1 — joué, analysé (07/12, 12:00)
 
-Décisions saisies et dépouillées dans `CONTEXT.md` (section « Tour d'entraînement 1 ») et `Tour_0/`.
+Décisions d'équipe enregistrées et dépouillées : `Historique/tour_00_notes.md`, `CONTEXT.md`, `Tour_0/`.
+Prévisionnel retenu : **−163 392 k USD, ventes +17 %** (base : colonne d'Augustin).
 
-- [x] Relever les décisions et le prévisionnel des 5 colonnes.
+- [x] Relever les décisions et le prévisionnel des 5 brouillons individuels.
 - [x] Diagnostic chiffré : baisse de prix USA coûteuse, licence Tech 2 prématurée, aucun levier d'offre.
+- [x] Décision d'équipe enregistrée dans la colonne `Vert` (prix relevés, deux licences, dette +200 000 k).
+- [x] Export Cesim de la situation initiale archivé et renommé (`Historique/tour_00_situation-initiale.xls`).
 - [ ] Confirmer dans `Planning` que le tour d'entraînement est bien sans effet sur le tour 1.
-- [ ] **Vérifier que la colonne Équipe (Vert) est renseignée avant chaque échéance** — elle était vide à
+- [ ] **Vérifier que la colonne Équipe (`Vert`) est renseignée avant chaque échéance** — elle était vide à
       11:30 (résultat prévu −319 857 k, −100 % de ventes).
-- [ ] Relever les **résultats réels** du tour d'entraînement (parts obtenues, ventes par zone, cours de
-      l'action) : c'est la mesure des élasticités prix / pub / fonctionnalités.
 - [ ] Vérifier l'écart de 29 000 k entre l'EBITDA du compte de résultat (−76 402) et celui du tableau de
-      trésorerie (−47 402).
+      trésorerie (−47 402) du brouillon de Matthieu.
+
+## Routine après chaque tour
+
+- [ ] Télécharger l'export Cesim et le ranger en `Historique/tour_NN_resultats.xls`.
+- [ ] Écrire `Historique/tour_NN_notes.md` : décisions prises, prévision vs réel, écart expliqué.
+- [ ] Relever chez les 7 concurrents : prix par zone, fonctionnalités, publicité, usines achetées,
+      sous-traitance, licences R&D, dette et dividendes, parts de marché par techno.
+- [ ] Mettre à jour le bilan : gearing, trésorerie par zone, notation de crédit, ROCE vs 9 %,
+      cours de l'action et TSR.
+- [ ] Mettre à jour `CONTEXT.md` et `DECISIONS.md`, puis commit.
 
 ## Tour 1 officiel — ordre de priorité
 

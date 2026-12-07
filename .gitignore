@@ -5,3 +5,7 @@
 secrets/
 __pycache__/
 .DS_Store
+
+# fichiers temporaires LibreOffice / Excel
+~$*
+.~lock*
