@@ -760,3 +760,21 @@ Trois erreurs à corriger avant l'échéance :
 - **Seul Matthieu a traité le financement** (rapatriement de 190 000 k). Les deux colonnes à 2 usines en Asie
   (320 000 k de capex pour une zone qui démarre à 2 000 k de trésorerie) devront financer au tour 2 : sans
   transfert interne, la plateforme contractera un emprunt court terme imprévu.
+
+## Tour 1 — état financier au 15:19 (`Tour_1/actuel_tour1.png`)
+
+Colonne Matthieu : CA **1 702 971** (+83,2 %) ; R&D 157 142 (dont 55 000 de licence Tech 1 « 1
+fonctionnalité ») ; **EBITDA 775 496** ; EBIT 653 096 ; **charges financières nettes 12 018** ; impôt
+~231 000 ; **résultat net 409 830**.
+
+Décisions financières saisies : **dette long terme −50 000 k** ; aucun dividende, aucune émission ;
+**transferts USA → Asie +200 000 et USA → Europe −200 000**.
+
+Santé financière : marge d'EBITDA 45,5 %, charges financières à 0,7 % du CA. Après le tour, les fonds
+propres passent à ~870 900 k et la dette nette devient **négative** (≈ −160 000 k) : la note doit remonter,
+donc les taux baisser de 6,4 % vers 4 %.
+
+Point de vigilance : la zone Europe ne démarre qu'avec 29 545 k de trésorerie. Un rapatriement de 200 000 k
+la ferait passer sous le minimum de 2 000 k et déclencherait un **emprunt court terme imprévu à 8 %** en
+Europe — ce qui annule le gain du remboursement de 50 000 k. À ramener autour de 140 000-150 000 k et à
+vérifier sur le graphique « Gestion de la trésorerie internationale ».
